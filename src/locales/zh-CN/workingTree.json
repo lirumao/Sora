@@ -1,0 +1,119 @@
+{
+  "headers": {
+    "changedFiles": "更改的文件",
+    "files": "文件",
+    "changes": "更改（{count}）",
+    "staged": "已暂存（{count}）",
+    "conflicts": "冲突（{count}）"
+  },
+  "actions": {
+    "discardAll": "丢弃所有更改",
+    "stageAll": "全部暂存",
+    "unstageAll": "全部取消暂存",
+    "stageSelected": "暂存所选（{count}）",
+    "unstageSelected": "取消暂存所选（{count}）",
+    "discardSelected": "丢弃所选更改（{count}）",
+    "stage": "暂存",
+    "unstage": "取消暂存",
+    "discard": "丢弃",
+    "clearSelection": "清除选择",
+    "selectedCount": "已选择 {count} 项",
+    "stashSelected": "贮藏"
+  },
+  "state": {
+    "loadingFiles": "正在加载文件…",
+    "noFilesInCommit": "此提交中没有更改的文件",
+    "noChangesBetweenCommits": "这些提交之间没有文件更改",
+    "noUnstaged": "没有未暂存的更改",
+    "nothingStaged": "暂存文件后即可提交"
+  },
+  "changes": {
+    "summary": "{branch} 上有 {count} 个文件更改"
+  },
+  "stash": {
+    "wipOn": "在 {branch} 上的 WIP",
+    "wip": "WIP",
+    "close": "关闭贮藏文件",
+    "nothingToStash": "没有可贮藏的更改。"
+  },
+  "commit": {
+    "summary": "提交 {count} 个文件的更改",
+    "summaryAmend": "修补 {count} 个文件的更改",
+    "summaryRequired": "输入提交信息",
+    "summaryPlaceholder": "提交摘要",
+    "summaryPlaceholderAmend": "提交摘要（留空则保留原信息）",
+    "summaryLimit": "最多 {count} 个字符",
+    "descriptionPlaceholder": "描述",
+    "noCommitsToAmend": "还没有可修补的提交",
+    "amend": "修补上一个提交",
+    "commitAndPush": "提交并推送",
+    "amendAndPush": "修补并推送",
+    "commitAndForcePush": "提交并强制推送（带 lease）",
+    "amendAndForcePush": "修补并强制推送（带 lease）",
+    "commitOptions": "提交选项",
+    "shaCopied": "SHA 已复制到剪贴板",
+    "mergeCommit": "合并提交",
+    "parents": "父提交："
+  },
+  "compare": {
+    "title": "正在比较提交",
+    "filesChanged": "{count} 个文件更改",
+    "hint": "按住 Shift 点击另一个提交进行比较",
+    "exit": "退出比较模式"
+  },
+  "multiSelect": {
+    "count": "已选择 {count} 个提交",
+    "title": "正在查看 {count} 个提交的差异"
+  },
+  "fileHistory": {
+    "title": "文件历史"
+  },
+  "fileMenu": {
+    "viewHistory": "查看文件历史",
+    "revealInFinder": "在访达中显示",
+    "copyPath": "复制路径",
+    "pathCopied": "路径已复制到剪贴板",
+    "viewDiff": "查看差异",
+    "restoreVersion": "从此版本还原文件",
+    "useOurs": "采用当前 ({branch})",
+    "useTheirs": "采用传入 ({branch})",
+    "markResolved": "标记为已解决",
+    "markConflicted": "标记为冲突",
+    "resolveConflict": "解决冲突",
+    "stage": "暂存更改",
+    "unstage": "取消暂存更改",
+    "discard": "丢弃更改",
+    "ignore": "忽略",
+    "ignoreFile": "忽略 '{name}'",
+    "ignoreFolder": "忽略 '{folder}/' 中的所有文件",
+    "ignoreExtension": "忽略所有扩展名为 '{extension}' 的文件",
+    "stashFile": "贮藏文件",
+    "fileBlame": "文件追溯",
+    "openFile": "打开文件",
+    "createPatch": "创建补丁…",
+    "deleteFile": "删除文件",
+    "stageFile": "暂存文件",
+    "unstageFile": "取消暂存文件",
+    "applyStashedFile": "应用贮藏中的文件",
+    "ignoreAndStopTracking": "忽略并停止跟踪",
+    "openInMergeTool": "在外部合并工具中打开",
+    "openInDiffTool": "在外部差异工具中打开",
+    "openInExternalEditor": "在外部编辑器中打开",
+    "openInDefaultProgram": "使用默认程序打开文件",
+    "editFile": "编辑文件"
+  },
+  "view": {
+    "aria": "文件列表视图",
+    "path": "路径",
+    "tree": "树形"
+  },
+  "status": {
+    "modified": "已修改",
+    "added": "已添加",
+    "deleted": "已删除",
+    "renamed": "已重命名",
+    "conflicted": "冲突",
+    "copied": "已复制",
+    "ignored": "已忽略"
+  }
+}

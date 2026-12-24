@@ -1,0 +1,180 @@
+{
+  "columns": {
+    "refs": "Nhánh / thẻ",
+    "graph": "Đồ thị",
+    "sha": "SHA",
+    "when": "Thời gian"
+  },
+  "showColumns": "Hiện cột",
+  "columnMenu": {
+    "sha": "SHA",
+    "when": "Thời gian",
+    "timeIndicators": "Mốc thời gian",
+    "mergeIndicators": "Chỉ báo merge"
+  },
+  "empty": {
+    "title": "Chưa có commit nào",
+    "body": "Hãy tạo commit đầu tiên để lịch sử xuất hiện tại đây."
+  },
+  "loadingMore": "Đang tải thêm commit…",
+  "commitRow": {
+    "hiddenRefs": "+{count} nữa",
+    "mergeCommit": "Commit merge"
+  },
+  "branchInput": {
+    "placeholder": "Nhập tên nhánh"
+  },
+  "commitMenu": {
+    "checkout": "Checkout commit",
+    "createBranch": "Tạo nhánh tại đây",
+    "mergeBranchIntoCurrent": "Merge {branch} vào {current}",
+    "rebaseCurrentOntoBranch": "Rebase {current} lên {branch}",
+    "deleteBranch": "Xóa {branch}",
+    "cherryPick": "Cherry-pick",
+    "revert": "Revert commit",
+    "mergeIntoCurrent": "Merge vào nhánh hiện tại",
+    "merge": "Merge",
+    "squashMerge": "Squash merge",
+    "rebaseFromHere": "Rebase từ đây",
+    "interactiveRebase": "Rebase tương tác từ đây",
+    "resetToHere": "Reset nhánh hiện tại về đây",
+    "resetSoft": "Soft",
+    "resetMixed": "Mixed",
+    "resetHard": "Hard",
+    "copySha": "Sao chép SHA",
+    "openOnGithub": "Mở trên GitHub",
+    "hideAuthor": "Ẩn commit của {name}",
+    "cherryPickCount": "Cherry-pick {count} commit…",
+    "squashCount": "Squash {count} commit…",
+    "rebaseSelection": "Rebase các commit đã chọn…",
+    "clearSelection": "Bỏ chọn",
+    "compareSelection": "So sánh các commit đã chọn",
+    "copyTagName": "Sao chép tên thẻ"
+  },
+  "branchMenu": {
+    "checkout": "Checkout",
+    "checkoutLocal": "Checkout nhánh cục bộ",
+    "createBranch": "Tạo nhánh tại đây",
+    "createWorktree": "Tạo worktree từ nhánh",
+    "mergeIntoCurrent": "Merge vào nhánh hiện tại",
+    "rebaseCurrentOntoThis": "Rebase nhánh hiện tại lên nhánh này",
+    "interactiveRebaseOntoThis": "Rebase tương tác lên nhánh này…",
+    "interactiveRebaseCurrentOntoBranch": "Rebase tương tác {current} lên {branch}…",
+    "cherryPickTip": "Cherry-pick commit đầu nhánh",
+    "copyBranchName": "Sao chép tên nhánh",
+    "copyTipSha": "Sao chép SHA commit đầu nhánh",
+    "copyCommitLink": "Sao chép liên kết commit trên GitHub",
+    "copyBranchLink": "Sao chép liên kết nhánh trên GitHub",
+    "copy": "Sao chép",
+    "compareWithCurrent": "So sánh với nhánh hiện tại",
+    "setUpstream": "Đặt upstream…",
+    "rename": "Đổi tên…",
+    "pin": "Ghim vào yêu thích",
+    "unpin": "Bỏ ghim khỏi yêu thích",
+    "createTag": "Tạo thẻ tại đây…",
+    "deleteRemote": "Xóa nhánh remote",
+    "delete": "Xóa nhánh",
+    "rebaseSelectionOnto": "Rebase {count} commit lên nhánh này",
+    "solo": "Solo",
+    "stopSolo": "Dừng chế độ Solo"
+  },
+  "stashMenu": {
+    "apply": "Áp dụng stash",
+    "pop": "Pop stash",
+    "delete": "Xóa stash",
+    "editMessage": "Sửa thông điệp stash"
+  },
+  "stashRow": {
+    "wipOn": "WIP trên {branch}",
+    "wip": "WIP",
+    "unknownBase": "không rõ base",
+    "hint": "base {sha} · ngoài vùng hiển thị",
+    "hintWithSubject": "base {sha} · {subject} · ngoài vùng hiển thị",
+    "title": "Stash được tạo trên {base}. Commit này không nằm trong cửa sổ đã tải (hãy tải thêm commit) hoặc đã bị viết lại bởi amend/rebase — khi đó hãy áp dụng stash thủ công trên commit kế nhiệm.",
+    "titleWithSubject": "Stash được tạo trên {base}, “{subject}”. Commit này không nằm trong cửa sổ đã tải (hãy tải thêm commit) hoặc đã bị viết lại bởi amend/rebase — khi đó hãy áp dụng stash thủ công trên commit kế nhiệm.",
+    "boxTitleNoBase": "Stash (không rõ base)",
+    "boxTitle": "Stash trên {sha}",
+    "boxTitleOutsideView": "Stash trên {sha} — ngoài vùng hiển thị",
+    "boxTitleOutsideViewWithSubject": "Stash trên {sha} “{subject}” — ngoài vùng hiển thị"
+  },
+  "pendingRow": {
+    "messagePlaceholder": "Thông điệp commit",
+    "worktreeOn": "trên {branch}",
+    "status": {
+      "modified": "Đã sửa",
+      "added": "Đã thêm",
+      "deleted": "Đã xóa",
+      "renamed": "Đã đổi tên",
+      "copied": "Đã sao chép",
+      "conflicted": "Xung đột",
+      "ignored": "Bị bỏ qua"
+    }
+  },
+  "toast": {
+    "copiedSha": "Đã sao chép SHA vào clipboard",
+    "openingOnGithub": "Đang mở commit trên GitHub",
+    "noGithubRemote": "Chưa cấu hình remote GitHub cho kho lưu trữ này",
+    "clipboardUnavailable": "Clipboard không khả dụng",
+    "copyFailed": "Không thể sao chép vào clipboard",
+    "copied": "Đã sao chép {target}",
+    "selectionNotLoaded": "Một số commit đã chọn chưa được tải.",
+    "linearRangeRequired": "Chọn một khoảng liền kề, tuyến tính trên nhánh hiện tại.",
+    "rebaseFromHead": "Khoảng đã chọn phải bao gồm đầu nhánh hiện tại.",
+    "rootCommitRange": "Không thể rebase khoảng bắt đầu từ commit gốc."
+  },
+  "copyTarget": {
+    "branchName": "tên nhánh",
+    "commitSha": "SHA commit",
+    "link": "liên kết",
+    "tagName": "tên thẻ"
+  },
+  "timeMarkers": {
+    "hour1": "1 giờ trước",
+    "hours2": "2 giờ trước",
+    "hours6": "6 giờ trước",
+    "day1": "1 ngày trước",
+    "days2": "2 ngày trước",
+    "week1": "1 tuần trước",
+    "weeks2": "2 tuần trước",
+    "month1": "1 tháng trước",
+    "months2": "2 tháng trước",
+    "months3": "3 tháng trước",
+    "months6": "6 tháng trước",
+    "year1": "1 năm trước",
+    "years2": "2 năm trước",
+    "years5": "5 năm trước"
+  },
+  "conflictBanner": {
+    "merge": "Đã tìm thấy {count} xung đột tệp khi thử merge vào {target}",
+    "rebase": "Đã tìm thấy {count} xung đột tệp trong khi rebase",
+    "cherryPick": "Đã tìm thấy {count} xung đột tệp khi thử cherry-pick lên {target}",
+    "revert": "Đã tìm thấy {count} xung đột tệp khi thử revert thay đổi trên {target}",
+    "pending": "{count} xung đột chưa được giải quyết trong {target}"
+  },
+  "viewMenu": {
+    "title": "Tùy chọn hiển thị",
+    "heading": "Chế độ xem commit",
+    "onlyMyWork": "Chỉ công việc của tôi",
+    "hiddenAuthors": "Ẩn commit của tác giả",
+    "noAuthors": "Không có tác giả trong chế độ xem",
+    "clearHiddenAuthors": "Hiện tất cả tác giả",
+    "resetFilters": "Đặt lại bộ lọc hiển thị",
+    "showHiddenBranches": "Hiện các nhánh bị ẩn ({count})",
+    "stopSoloing": "Dừng chế độ Solo ({count})",
+    "showHiddenRefs": "Hiện {count} thẻ/remote bị ẩn"
+  },
+  "emptyFiltered": {
+    "title": "Không có commit nào khớp bộ lọc hiển thị",
+    "body": "Bộ lọc của bạn đang ẩn mọi commit đã tải. Đặt lại để xem lại lịch sử.",
+    "reset": "Đặt lại bộ lọc"
+  },
+  "detachedHead": {
+    "title": "HEAD tách rời",
+    "message": "Các commit tạo ở đây không thuộc nhánh nào.",
+    "createBranch": "Tạo nhánh tại đây"
+  },
+  "prompts": {
+    "rebaseSelectionMessage": "Rebase các commit đã chọn lên nhánh nào?"
+  },
+  "rebaseFromHere": "Rebase nhánh hiện tại lên commit này"
+}

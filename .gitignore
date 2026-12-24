@@ -1,0 +1,16 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+*.log
+.DS_Store
+coverage
+.vitest/
+tmp/
+worktrees/
+.playwright-mcp/
+local-certs/
+*.pfx
+*.key
+*.p12
+*.cer

@@ -1,0 +1,119 @@
+{
+  "headers": {
+    "changedFiles": "Změněné soubory",
+    "files": "Soubory",
+    "changes": "Změny ({count})",
+    "staged": "Připravené ({count})",
+    "conflicts": "Konflikty ({count})"
+  },
+  "actions": {
+    "discardAll": "Zahodit všechny změny",
+    "stageAll": "Připravit vše",
+    "unstageAll": "Zrušit přípravu všeho",
+    "stageSelected": "Připravit vybrané ({count})",
+    "unstageSelected": "Zrušit přípravu vybraných ({count})",
+    "discardSelected": "Zahodit vybrané ({count})",
+    "stage": "Připravit",
+    "unstage": "Zrušit přípravu",
+    "discard": "Zahodit",
+    "clearSelection": "Zrušit výběr",
+    "selectedCount": "vybráno: {count}",
+    "stashSelected": "Stash"
+  },
+  "state": {
+    "loadingFiles": "Načítání souborů…",
+    "noFilesInCommit": "V tomto commitu nebyly změněny žádné soubory",
+    "noChangesBetweenCommits": "Mezi těmito commity nejsou žádné změny souborů",
+    "noUnstaged": "Žádné nepřipravené změny",
+    "nothingStaged": "Připravte soubory k commitu"
+  },
+  "changes": {
+    "summary": "{count} soubor změněn na {branch} | {count} soubory změněny na {branch} | {count} souborů změněno na {branch}"
+  },
+  "stash": {
+    "wipOn": "WIP na {branch}",
+    "wip": "WIP",
+    "close": "Zavřít soubory stashe",
+    "nothingToStash": "Není co uložit do stashe."
+  },
+  "commit": {
+    "summary": "Commit změn v {count} souboru | Commit změn ve {count} souborech | Commit změn v {count} souborech",
+    "summaryAmend": "Amendovat změny v {count} souboru | Amendovat změny ve {count} souborech | Amendovat změny v {count} souborech",
+    "summaryRequired": "Zadejte zprávu commitu",
+    "summaryPlaceholder": "Shrnutí commitu",
+    "summaryPlaceholderAmend": "Shrnutí commitu (prázdné ponechá předchozí zprávu)",
+    "summaryLimit": "Maximálně {count} znaků",
+    "descriptionPlaceholder": "Popis",
+    "noCommitsToAmend": "Zatím nejsou žádné commity k amendaci",
+    "amend": "Amendovat předchozí commit",
+    "commitAndPush": "Commitnout a pushnout",
+    "amendAndPush": "Amendovat a pushnout",
+    "commitAndForcePush": "Commitnout a force-pushnout (s lease)",
+    "amendAndForcePush": "Amendovat a force-pushnout (s lease)",
+    "commitOptions": "Možnosti commitu",
+    "shaCopied": "SHA zkopírováno do schránky",
+    "mergeCommit": "Merge commit",
+    "parents": "Rodiče:"
+  },
+  "compare": {
+    "title": "Porovnání commitů",
+    "filesChanged": "{count} soubor změněn | {count} soubory změněny | {count} souborů změněno",
+    "hint": "Porovnání spustíte Shift+kliknutím na jiný commit",
+    "exit": "Ukončit režim porovnání"
+  },
+  "multiSelect": {
+    "count": "Vybráno {count} commitů",
+    "title": "Zobrazení diffu {count} commitů"
+  },
+  "fileHistory": {
+    "title": "Historie souboru"
+  },
+  "fileMenu": {
+    "viewHistory": "Zobrazit historii souboru",
+    "revealInFinder": "Zobrazit ve Finderu",
+    "copyPath": "Kopírovat cestu",
+    "pathCopied": "Cesta zkopírována do schránky",
+    "viewDiff": "Zobrazit diff",
+    "restoreVersion": "Obnovit soubor z této verze",
+    "useOurs": "Převzít aktuální ({branch})",
+    "useTheirs": "Převzít příchozí ({branch})",
+    "markResolved": "Označit jako vyřešené",
+    "markConflicted": "Označit jako konflikt",
+    "resolveConflict": "Vyřešit konflikt",
+    "stage": "Připravit změny",
+    "unstage": "Zrušit přípravu změn",
+    "discard": "Zahodit změny",
+    "ignore": "Ignorovat",
+    "ignoreFile": "Ignorovat '{name}'",
+    "ignoreFolder": "Všechny soubory ve složce '{folder}/'",
+    "ignoreExtension": "Všechny soubory s příponou '{extension}'",
+    "stashFile": "Uložit soubor do stashe",
+    "fileBlame": "Blame souboru",
+    "openFile": "Otevřít soubor",
+    "createPatch": "Vytvořit patch…",
+    "deleteFile": "Smazat soubor",
+    "stageFile": "Připravit soubor",
+    "unstageFile": "Zrušit přípravu souboru",
+    "applyStashedFile": "Použít soubor ze stashe",
+    "ignoreAndStopTracking": "Ignorovat a přestat sledovat",
+    "openInMergeTool": "Otevřít v externím nástroji pro sloučení",
+    "openInDiffTool": "Otevřít v externím nástroji pro diff",
+    "openInExternalEditor": "Otevřít v externím editoru",
+    "openInDefaultProgram": "Otevřít soubor ve výchozím programu",
+    "editFile": "Upravit soubor"
+  },
+  "view": {
+    "aria": "Zobrazení seznamu souborů",
+    "path": "Cesta",
+    "tree": "Strom"
+  },
+  "status": {
+    "modified": "Změněno",
+    "added": "Přidáno",
+    "deleted": "Smazáno",
+    "renamed": "Přejmenováno",
+    "conflicted": "V konfliktu",
+    "copied": "Zkopírováno",
+    "ignored": "Ignorováno"
+  }
+}

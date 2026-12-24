@@ -1,0 +1,39 @@
+[package]
+name = "git-light"
+version = "0.1.0"
+description = "Sora — Minimalist Pure-White Git Desktop Client"
+authors = ["lirumao <https://github.com/lirumao>"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-os = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.23"
+time = { version = "0.3", features = ["formatting", "parsing", "macros"] }
+notify = "9"
+uuid = { version = "1", features = ["v4"] }
+tokio = { version = "1", features = ["process", "rt-multi-thread", "time", "macros", "sync", "io-util", "fs"] }
+portable-pty = { version = "0.9", default-features = false }
+open = "5"
+
+[dev-dependencies]
+tempfile = "3"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+# Dev builds: line tables only for the app, no debug info for dependencies.
+# Full debug info is what makes Tauri dev builds slow and the target dir huge.
+[profile.dev]
+debug = "line-tables-only"
+incremental = true
+
+[profile.dev.package."*"]
+debug = 0

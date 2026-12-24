@@ -1,0 +1,327 @@
+{
+  "button": "Settings",
+  "dialog": {
+    "title": "Preferences",
+    "close": "Close preferences"
+  },
+  "categories": {
+    "general": "General",
+    "appearance": "Appearance",
+    "editor": "Editor",
+    "interface": "Interface",
+    "language": "Language",
+    "views": "Views",
+    "commitGraph": "Commit Graph",
+    "sidebar": "Sidebar",
+    "repository": "Repository",
+    "changes": "Changes",
+    "commits": "Commits",
+    "sync": "Sync",
+    "application": "Application",
+    "privacy": "Privacy",
+    "shortcuts": "Shortcuts",
+    "credits": "Credits"
+  },
+  "appearance": {
+    "theme": "Color theme",
+    "themeDescription": "Choose a color palette for the application interface.",
+    "typography": "Typography",
+    "codeColors": "Code colors",
+    "codeColorsDescription": "Choose the syntax colors used for code in diffs and blame."
+  },
+  "syntaxThemes": {
+    "app": "Match app theme",
+    "gitkraken": "GitKraken",
+    "github-dark": "GitHub Dark",
+    "one-dark": "One Dark",
+    "dracula": "Dracula",
+    "monokai": "Monokai"
+  },
+  "interfaceMode": {
+    "title": "Interface mode",
+    "description": "Basic hides advanced actions like stash, rebase, and terminal. Advanced shows everything.",
+    "basic": "Basic",
+    "basicDescription": "Essential Git actions only. Hides stash, rebase, cherry-pick, tags, and more.",
+    "advanced": "Advanced",
+    "advancedDescription": "Full toolbar, sidebar sections, and commit actions."
+  },
+  "fontSize": {
+    "title": "Font size",
+    "description": "Increase or decrease text and interface elements across the whole app."
+  },
+  "language": {
+    "title": "Language",
+    "description": "Language of the app interface.",
+    "system": "System",
+    "systemDescription": "Follow your operating system language. Currently {language}."
+  },
+  "avatars": {
+    "title": "Avatars",
+    "authorAvatars": "Author avatars",
+    "authorAvatarsDescription": "Load GitHub and Gravatar images for commit authors. Turn off to show initials only and send no avatar requests.",
+    "clearCache": "Clear avatar cache",
+    "clearCacheDescription": "Forget cached GitHub logins and failed lookups, then resolve avatars again.",
+    "clear": "Clear",
+    "cleared": "Cleared"
+  },
+  "privacy": {
+    "description": "Control remote images and the data cached for commit authors."
+  },
+  "toolbar": {
+    "title": "Toolbar",
+    "compact": "Compact toolbar",
+    "compactDescription": "Use a shorter toolbar with smaller buttons and tighter spacing."
+  },
+  "layout": {
+    "panels": "Panels",
+    "showLeftSidebar": "Show left sidebar",
+    "showLeftSidebarDescription": "Display the branch sidebar on the left.",
+    "showRightPanel": "Show right panel",
+    "showRightPanelDescription": "Display the working tree and diff panel on the right.",
+    "reset": "Reset",
+    "resetDescription": "Restore default panel sizes and expand both side panels.",
+    "resetAction": "Reset panel layout"
+  },
+  "statusBar": {
+    "title": "Status bar",
+    "description": "Choose which items appear in the bottom status bar.",
+    "version": "App version",
+    "versionDescription": "Show the app version at the left edge.",
+    "zoom": "Zoom control",
+    "zoomDescription": "Show the interface zoom selector.",
+    "commits": "Commit count",
+    "commitsDescription": "Show how many commits are loaded in the graph.",
+    "output": "Output toggle",
+    "outputDescription": "Show the button that opens the Git output panel.",
+    "stagedChanged": "Staged and changed files",
+    "stagedChangedDescription": "Show the staged and changed file counts."
+  },
+  "changes": {
+    "description": "Control how changed files are listed in the working tree and commit panels.",
+    "fileList": "File list",
+    "treeView": "Tree view",
+    "treeViewDescription": "Group changed files in a collapsible folder hierarchy.",
+    "mergeConflicts": "Merge conflicts",
+    "mergeTool": "External merge tool",
+    "mergeToolDescription": "Git mergetool name to use for conflicts (e.g. opendiff, meld, vscode). Leave empty to use git config merge.tool.",
+    "mergeToolPlaceholder": "Use git config merge.tool"
+  },
+  "commits": {
+    "description": "Default options applied to new commits.",
+    "options": "Commit options",
+    "signOff": "Sign off commit",
+    "signOffDescription": "Add a Signed-off-by trailer to commit messages (--signoff).",
+    "sign": "Sign commit (GPG/SSH)",
+    "signDescription": "Sign with GPG/SSH key (-S). Requires user.signingkey in git config."
+  },
+  "commitGraph": {
+    "description": "Control which commits appear in the graph and which columns are shown.",
+    "history": "History",
+    "showAllBranches": "Show all branches",
+    "showAllBranchesDescription": "Display commits from every branch, not just the checked-out branch.",
+    "recentCommits": "Recent commits to load",
+    "recentCommitsSummary": "Maximum number of commits fetched for the graph.",
+    "recentCommitsDescription": "Maximum number of commits fetched for the graph. Minimum {min}; {recommended} recommended.",
+    "columns": "Columns",
+    "columnsDescription": "Choose which optional columns are shown in the graph rows.",
+    "indicators": "Indicators",
+    "timeIndicators": "Time indicators",
+    "timeIndicatorsDescription": "Show dividers like “a week ago” between commits in the graph.",
+    "mergeIndicators": "Merge indicators",
+    "mergeIndicatorsDescription": "Mark merge commits with a merge icon in the commit message column.",
+    "columnWidths": "Column widths",
+    "resetWidths": "Reset widths",
+    "columnWidthsDescription": "Exact pixel widths, or drag the column edges in the graph header.",
+    "filters": "Filters",
+    "onlyMyWork": "Only my work",
+    "onlyMyWorkDescription": "Show all your commits plus the main/qa first-parent history for context. Other people's side branches stay hidden. Matches the email in git user.email.",
+    "hiddenAuthors": "Hidden authors",
+    "hiddenAuthorsDescription": "Commits from these authors are hidden from the graph. Hide more from a commit's right-click menu.",
+    "noLoadedAuthors": "No authors loaded yet. Open a repository to see them.",
+    "clearHiddenAuthors": "Show all authors"
+  },
+  "columnDescriptions": {
+    "author": "Show the commit author avatar and name in each row.",
+    "sha": "Show the abbreviated commit hash in each row.",
+    "when": "Show how long ago each commit was made."
+  },
+  "sidebar": {
+    "description": "Choose how each branch sidebar section is shown: expanded, collapsed to its header, or hidden entirely.",
+    "sections": "Sections"
+  },
+  "sectionDescriptions": {
+    "favorites": "Pinned branches shown at the top of the sidebar.",
+    "localBranches": "Local branch list and branch groups.",
+    "remoteBranches": "Remote-tracking branches grouped by remote.",
+    "tags": "Annotated and lightweight tags in the repository.",
+    "stashes": "Saved stashes with message and branch context.",
+    "worktrees": "Linked worktrees and their checkout paths."
+  },
+  "sync": {
+    "description": "Keep remote-tracking branches fresh without leaving the app.",
+    "backgroundFetch": "Background fetch",
+    "autoFetchInterval": "Auto-fetch interval",
+    "autoFetchIntervalDescription": "Silently fetch all remotes on a schedule. No banner, no toast — the graph just updates."
+  },
+  "intervals": {
+    "disabled": "Disabled",
+    "everyMinute": "Every minute",
+    "every5Minutes": "Every 5 minutes",
+    "every10Minutes": "Every 10 minutes",
+    "every30Minutes": "Every 30 minutes",
+    "everyHour": "Every hour",
+    "every2Hours": "Every 2 hours"
+  },
+  "credits": {
+    "version": "Version {version}",
+    "description": "Free, open-source desktop Git client (Tauri 2, Vue 3, TypeScript, Rust) — graph-first alternative to GitKraken with commit graph, branches, staging and real local Git operations.",
+    "builtBy": "Built by",
+    "license": "{license} License",
+    "website": "Website",
+    "sourceCode": "Source code",
+    "sponsor": "Sponsor on Ko-fi",
+    "links": "Links",
+    "openSource": "Open source",
+    "openSourceDescription": "Sora is made possible by these projects and their contributors.",
+    "basedOn": "Forked from and inspired by"
+  },
+  "columns": {
+    "author": "Author",
+    "sha": "SHA",
+    "when": "When"
+  },
+  "columnWidths": {
+    "refs": "Branch / tag",
+    "graph": "Graph",
+    "commit": "Commit",
+    "author": "Author",
+    "sha": "SHA",
+    "when": "When",
+    "ariaLabel": "{name} column width",
+    "hidden": "{range} · hidden"
+  },
+  "sections": {
+    "favorites": "Favorites",
+    "localBranches": "Local",
+    "remoteBranches": "Remote",
+    "tags": "Tags",
+    "stashes": "Stashes",
+    "worktrees": "Worktrees"
+  },
+  "sectionStates": {
+    "expanded": "Expanded",
+    "collapsed": "Collapsed",
+    "hidden": "Hidden"
+  },
+  "themes": {
+    "default": {
+      "label": "Default",
+      "description": "Dark palette with blue accents."
+    },
+    "dracula": {
+      "label": "Dracula",
+      "description": "Classic Dracula theme with purple and pink accents."
+    },
+    "light": {
+      "label": "Light",
+      "description": "Clean light palette inspired by GitHub and VS Code."
+    },
+    "claude": {
+      "label": "Claude",
+      "description": "Dark warm charcoal palette inspired by claude.ai."
+    },
+    "tokyo-night": {
+      "label": "Tokyo Night",
+      "description": "Dark blue Tokyo Night palette with vivid blue and purple accents."
+    },
+    "nord": {
+      "label": "Nord",
+      "description": "Cool arctic blue-gray palette with frost accents."
+    },
+    "gruvbox": {
+      "label": "Gruvbox",
+      "description": "Warm retro palette with bold yellow and earthy tones."
+    },
+    "rose-pine": {
+      "label": "Rosé Pine",
+      "description": "Muted midnight palette with soft rose and iris accents."
+    },
+    "one-dark": {
+      "label": "One Dark",
+      "description": "The familiar Atom One Dark palette with a blue accent."
+    },
+    "solarized-light": {
+      "label": "Solarized Light",
+      "description": "Low-contrast warm light palette from Solarized."
+    },
+    "custom": {
+      "label": "Custom",
+      "description": "Pick your own base colors and the rest is derived automatically."
+    },
+    "system": {
+      "label": "System",
+      "description": "Matches your operating system appearance."
+    }
+  },
+  "customTheme": {
+    "title": "Custom colors",
+    "description": "Choose the base colors. Borders, hover states, muted text, and syntax highlighting are derived from them.",
+    "reset": "Reset colors",
+    "app": "Background",
+    "panel": "Surface",
+    "fg": "Text",
+    "accent": "Accent",
+    "success": "Success",
+    "warning": "Warning",
+    "danger": "Danger"
+  },
+  "shortcuts": {
+    "disable": "Disable {name} shortcut",
+    "reset": "Reset {name} shortcut",
+    "conflictsWith": "Conflicts with: {names}",
+    "description": "Click a shortcut to record a new one. Esc cancels. Conflicts are highlighted.",
+    "restoreDefaults": "Restore defaults",
+    "disableTooltip": "Disable (clear shortcut)",
+    "resetTooltip": "Reset to default",
+    "recordHint": "Click to record new shortcut",
+    "recordingHint": "Press keys for shortcut, Esc to cancel",
+    "recording": "Press keys…"
+  },
+  "search": {
+    "title": "Search settings",
+    "open": "Search settings",
+    "openTooltip": "Search settings (/)",
+    "placeholder": "Search settings…",
+    "resultOne": "{count} result",
+    "resultMany": "{count} results",
+    "empty": "No settings match “{query}”.",
+    "columnAuthor": "Author column",
+    "columnSha": "SHA column",
+    "columnWhen": "When column",
+    "credits": "Credits and version",
+    "creditsDescription": "App version, author links and third-party credits.",
+    "shortcutDescription": "Shortcut · {category}"
+  },
+  "editor": {
+    "font": "Font",
+    "defaultFont": "Default",
+    "monospaceOnly": "Show only monospace fonts",
+    "fontSize": "Font size",
+    "tabSize": "Tab size",
+    "display": "Display",
+    "syntaxHighlighting": "Syntax highlighting",
+    "lineNumbers": "Show line numbers",
+    "wordWrap": "Word wrap",
+    "externalEditorTitle": "External Editor",
+    "externalEditor": "Editor preset",
+    "externalEditorDescription": "Choose which editor opens repositories and worktrees.",
+    "externalEditorPresets": {
+      "vscode": "VS Code",
+      "cursor": "Cursor",
+      "custom": "Custom"
+    },
+    "externalEditorCustomPath": "Executable path",
+    "externalEditorCustomPathHint": "Full path or command name of your editor executable.",
+    "externalEditorCustomPathPlaceholder": "e.g. /usr/local/bin/nvim or C:\\Tools\\editor.exe"
+  }
+}

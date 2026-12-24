@@ -1,0 +1,119 @@
+{
+  "headers": {
+    "changedFiles": "Changed files",
+    "files": "Files",
+    "changes": "Changes ({count})",
+    "staged": "Staged ({count})",
+    "conflicts": "Conflicts ({count})"
+  },
+  "actions": {
+    "discardAll": "Discard all changes",
+    "stageAll": "Stage All",
+    "unstageAll": "Unstage All",
+    "stageSelected": "Stage Selected ({count})",
+    "unstageSelected": "Unstage Selected ({count})",
+    "discardSelected": "Discard Selected ({count})",
+    "stage": "Stage",
+    "unstage": "Unstage",
+    "discard": "Discard",
+    "clearSelection": "Clear selection",
+    "selectedCount": "{count} selected",
+    "stashSelected": "Stash"
+  },
+  "state": {
+    "loadingFiles": "Loading files…",
+    "noFilesInCommit": "No files changed in this commit",
+    "noChangesBetweenCommits": "No file changes between these commits",
+    "noUnstaged": "No unstaged changes",
+    "nothingStaged": "Stage files to commit them"
+  },
+  "changes": {
+    "summary": "{count} file changed on {branch} | {count} files changed on {branch}"
+  },
+  "stash": {
+    "wipOn": "WIP on {branch}",
+    "wip": "WIP",
+    "close": "Close stash files",
+    "nothingToStash": "Nothing to stash."
+  },
+  "commit": {
+    "summary": "Commit Changes to {count} File | Commit Changes to {count} Files",
+    "summaryAmend": "Amend Changes to {count} File | Amend Changes to {count} Files",
+    "summaryRequired": "Type a Message to Commit",
+    "summaryPlaceholder": "Commit Summary",
+    "summaryPlaceholderAmend": "Commit Summary (empty keeps previous message)",
+    "summaryLimit": "Up to {count} characters",
+    "descriptionPlaceholder": "Description",
+    "noCommitsToAmend": "No commits to amend yet",
+    "amend": "Amend previous commit",
+    "commitAndPush": "Commit & Push",
+    "amendAndPush": "Amend & Push",
+    "commitAndForcePush": "Commit & Force Push (with lease)",
+    "amendAndForcePush": "Amend & Force Push (with lease)",
+    "commitOptions": "Commit options",
+    "shaCopied": "Copied SHA to clipboard",
+    "mergeCommit": "Merge commit",
+    "parents": "Parents:"
+  },
+  "compare": {
+    "title": "Comparing commits",
+    "filesChanged": "{count} file changed | {count} files changed",
+    "hint": "Shift+click another commit to compare",
+    "exit": "Exit compare mode"
+  },
+  "multiSelect": {
+    "count": "{count} commits selected",
+    "title": "Viewing diff of {count} commits"
+  },
+  "fileHistory": {
+    "title": "File History"
+  },
+  "fileMenu": {
+    "viewHistory": "File History",
+    "revealInFinder": "Show in Finder",
+    "copyPath": "Copy file path",
+    "pathCopied": "Copied path to clipboard",
+    "viewDiff": "View Diff",
+    "restoreVersion": "Restore File from This Version",
+    "useOurs": "Take current ({branch})",
+    "useTheirs": "Take incoming ({branch})",
+    "markResolved": "Mark resolved",
+    "markConflicted": "Mark conflicted",
+    "resolveConflict": "Resolve Conflict",
+    "stage": "Stage Changes",
+    "unstage": "Unstage Changes",
+    "discard": "Discard Changes",
+    "ignore": "Ignore",
+    "ignoreFile": "Ignore '{name}'",
+    "ignoreFolder": "All files in '{folder}/'",
+    "ignoreExtension": "All files with the extension '{extension}'",
+    "stashFile": "Stash File",
+    "fileBlame": "File Blame",
+    "openFile": "Open File",
+    "createPatch": "Create patch from file changes",
+    "deleteFile": "Delete file",
+    "stageFile": "Stage file",
+    "unstageFile": "Unstage file",
+    "applyStashedFile": "Apply Stashed File",
+    "ignoreAndStopTracking": "Ignore and Stop Tracking",
+    "openInMergeTool": "Open in external merge tool",
+    "openInDiffTool": "Open in external diff tool",
+    "openInExternalEditor": "Open in external editor",
+    "openInDefaultProgram": "Open file in default program",
+    "editFile": "Edit file"
+  },
+  "view": {
+    "aria": "File list view",
+    "path": "Path",
+    "tree": "Tree"
+  },
+  "status": {
+    "modified": "Modified",
+    "added": "Added",
+    "deleted": "Deleted",
+    "renamed": "Renamed",
+    "conflicted": "Conflicted",
+    "copied": "Copied",
+    "ignored": "Ignored"
+  }
+}

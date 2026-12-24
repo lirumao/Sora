@@ -1,0 +1,180 @@
+{
+  "columns": {
+    "refs": "Branch / tag",
+    "graph": "Grafik",
+    "sha": "SHA",
+    "when": "Waktu"
+  },
+  "showColumns": "Tampilkan kolom",
+  "columnMenu": {
+    "sha": "SHA",
+    "when": "Waktu",
+    "timeIndicators": "Indikator waktu",
+    "mergeIndicators": "Indikator merge"
+  },
+  "empty": {
+    "title": "Belum ada commit",
+    "body": "Buat commit pertama Anda untuk melihat riwayat muncul di sini."
+  },
+  "loadingMore": "Memuat lebih banyak commit…",
+  "commitRow": {
+    "hiddenRefs": "+{count} lainnya",
+    "mergeCommit": "Commit merge"
+  },
+  "branchInput": {
+    "placeholder": "Masukkan nama branch"
+  },
+  "commitMenu": {
+    "checkout": "Checkout Commit",
+    "createBranch": "Buat Branch di Sini",
+    "mergeBranchIntoCurrent": "Merge {branch} ke {current}",
+    "rebaseCurrentOntoBranch": "Rebase {current} ke {branch}",
+    "deleteBranch": "Hapus {branch}",
+    "cherryPick": "Cherry Pick",
+    "revert": "Revert Commit",
+    "mergeIntoCurrent": "Merge ke Saat Ini",
+    "merge": "Merge",
+    "squashMerge": "Squash merge",
+    "rebaseFromHere": "Rebase dari Sini",
+    "interactiveRebase": "Rebase Interaktif dari Sini",
+    "resetToHere": "Reset Branch Saat Ini ke Sini",
+    "resetSoft": "Soft",
+    "resetMixed": "Mixed",
+    "resetHard": "Hard",
+    "copySha": "Salin SHA",
+    "openOnGithub": "Buka di GitHub",
+    "hideAuthor": "Sembunyikan commit dari {name}",
+    "cherryPickCount": "Cherry-pick {count} commit…",
+    "squashCount": "Squash {count} commit…",
+    "rebaseSelection": "Rebase commit terpilih…",
+    "clearSelection": "Hapus pilihan",
+    "compareSelection": "Bandingkan commit terpilih",
+    "copyTagName": "Salin Nama Tag"
+  },
+  "branchMenu": {
+    "checkout": "Checkout",
+    "checkoutLocal": "Checkout Branch Lokal",
+    "createBranch": "Buat Branch di Sini",
+    "createWorktree": "Buat Worktree dari Branch",
+    "mergeIntoCurrent": "Merge ke Saat Ini",
+    "rebaseCurrentOntoThis": "Rebase Saat Ini ke Ini",
+    "interactiveRebaseOntoThis": "Rebase Interaktif ke Ini…",
+    "interactiveRebaseCurrentOntoBranch": "Rebase Interaktif {current} ke {branch}…",
+    "cherryPickTip": "Cherry Pick Commit Tip",
+    "copyBranchName": "Salin Nama Branch",
+    "copyTipSha": "Salin SHA Commit Tip",
+    "copyCommitLink": "Salin Tautan ke Commit di GitHub",
+    "copyBranchLink": "Salin Tautan ke Branch di GitHub",
+    "copy": "Salin",
+    "compareWithCurrent": "Bandingkan dengan Saat Ini",
+    "setUpstream": "Atur Upstream…",
+    "rename": "Ganti Nama…",
+    "pin": "Sematkan ke Favorit",
+    "unpin": "Lepas dari Favorit",
+    "createTag": "Buat Tag di Sini…",
+    "deleteRemote": "Hapus Branch Remote",
+    "delete": "Hapus Branch",
+    "rebaseSelectionOnto": "Rebase {count} commit ke branch ini",
+    "solo": "Solo",
+    "stopSolo": "Hentikan mode Solo"
+  },
+  "stashMenu": {
+    "apply": "Terapkan Stash",
+    "pop": "Pop Stash",
+    "delete": "Hapus Stash",
+    "editMessage": "Edit pesan stash"
+  },
+  "stashRow": {
+    "wipOn": "WIP di {branch}",
+    "wip": "WIP",
+    "unknownBase": "base tidak diketahui",
+    "hint": "base {sha} · di luar tampilan",
+    "hintWithSubject": "base {sha} · {subject} · di luar tampilan",
+    "title": "Stash dibuat di atas {base}. Commit ini tidak ada di jendela yang dimuat (muat lebih banyak commit) atau telah ditulis ulang oleh amend/rebase — dalam hal itu terapkan stash secara manual pada commit penerusnya.",
+    "titleWithSubject": "Stash dibuat di atas {base}, “{subject}”. Commit ini tidak ada di jendela yang dimuat (muat lebih banyak commit) atau telah ditulis ulang oleh amend/rebase — dalam hal itu terapkan stash secara manual pada commit penerusnya.",
+    "boxTitleNoBase": "Stash (base tidak diketahui)",
+    "boxTitle": "Stash di atas {sha}",
+    "boxTitleOutsideView": "Stash di atas {sha} — di luar tampilan yang dimuat",
+    "boxTitleOutsideViewWithSubject": "Stash di atas {sha} “{subject}” — di luar tampilan yang dimuat"
+  },
+  "pendingRow": {
+    "messagePlaceholder": "Pesan commit",
+    "worktreeOn": "di {branch}",
+    "status": {
+      "modified": "Diubah",
+      "added": "Ditambahkan",
+      "deleted": "Dihapus",
+      "renamed": "Diganti nama",
+      "copied": "Disalin",
+      "conflicted": "Konflik",
+      "ignored": "Diabaikan"
+    }
+  },
+  "toast": {
+    "copiedSha": "SHA disalin ke clipboard",
+    "openingOnGithub": "Membuka commit di GitHub",
+    "noGithubRemote": "Tidak ada remote GitHub yang dikonfigurasi untuk repositori ini",
+    "clipboardUnavailable": "Clipboard tidak tersedia",
+    "copyFailed": "Tidak dapat menyalin ke clipboard",
+    "copied": "Disalin {target}",
+    "selectionNotLoaded": "Beberapa commit terpilih belum dimuat.",
+    "linearRangeRequired": "Pilih rentang berurutan dan linear pada branch saat ini.",
+    "rebaseFromHead": "Rentang terpilih harus mencakup ujung branch saat ini.",
+    "rootCommitRange": "Rentang yang dimulai dari commit akar tidak dapat di-rebase."
+  },
+  "copyTarget": {
+    "branchName": "nama branch",
+    "commitSha": "SHA commit",
+    "link": "tautan",
+    "tagName": "nama tag"
+  },
+  "timeMarkers": {
+    "hour1": "1 jam lalu",
+    "hours2": "2 jam lalu",
+    "hours6": "6 jam lalu",
+    "day1": "sehari lalu",
+    "days2": "2 hari lalu",
+    "week1": "seminggu lalu",
+    "weeks2": "2 minggu lalu",
+    "month1": "sebulan lalu",
+    "months2": "2 bulan lalu",
+    "months3": "3 bulan lalu",
+    "months6": "6 bulan lalu",
+    "year1": "setahun lalu",
+    "years2": "2 tahun lalu",
+    "years5": "5 tahun lalu"
+  },
+  "conflictBanner": {
+    "merge": "{count} konflik file ditemukan saat mencoba menggabungkan ke {target}",
+    "rebase": "{count} konflik file ditemukan selama rebase",
+    "cherryPick": "{count} konflik file ditemukan saat mencoba cherry-pick ke {target}",
+    "revert": "{count} konflik file ditemukan saat mencoba merevert perubahan di {target}",
+    "pending": "{count} konflik belum diselesaikan di {target}"
+  },
+  "viewMenu": {
+    "title": "Opsi tampilan",
+    "heading": "Tampilan commit",
+    "onlyMyWork": "Hanya pekerjaan saya",
+    "hiddenAuthors": "Sembunyikan commit penulis",
+    "noAuthors": "Tidak ada penulis dalam tampilan",
+    "clearHiddenAuthors": "Tampilkan semua penulis",
+    "resetFilters": "Reset filter tampilan",
+    "showHiddenBranches": "Tampilkan branch tersembunyi ({count})",
+    "stopSoloing": "Hentikan mode Solo ({count})",
+    "showHiddenRefs": "Tampilkan {count} tag/remote tersembunyi"
+  },
+  "emptyFiltered": {
+    "title": "Tidak ada commit yang cocok dengan filter tampilan",
+    "body": "Filter Anda menyembunyikan semua commit yang dimuat. Reset untuk melihat riwayat lagi.",
+    "reset": "Reset filter"
+  },
+  "detachedHead": {
+    "title": "HEAD terlepas",
+    "message": "Commit yang dibuat di sini tidak terhubung ke branch mana pun.",
+    "createBranch": "Buat branch di sini"
+  },
+  "prompts": {
+    "rebaseSelectionMessage": "Rebase commit terpilih ke branch yang mana?"
+  },
+  "rebaseFromHere": "Rebase branch saat ini ke commit ini"
+}

@@ -1,0 +1,34 @@
+{
+  "dialog": {
+    "title": "Rebase interactif",
+    "ariaLabel": "Rebase interactif",
+    "onto": "Rebaser sur",
+    "basePlaceholder": "HEAD~5, main ou SHA de commit",
+    "load": "Charger",
+    "commitsAfter": "{count} commit après {sha} | {count} commits après {sha}",
+    "warning": "Cette opération réécrit l’historique des commits. Réorganisez les commits par glisser-déposer, choisissez une action pour chaque ligne, puis démarrez le rebase.",
+    "loading": "Chargement des commits…",
+    "empty": "Saisissez une référence de base et chargez les commits pour construire votre plan de rebase.",
+    "start": "Démarrer le rebase",
+    "cherryPickTitle": "Cherry-pick de commits",
+    "cherryPickCount": "{count} commits sélectionnés",
+    "cherryPickWarning": "Cette opération réécrit la branche actuelle en appliquant les commits sélectionnés dans l’ordre. Des conflits peuvent survenir.",
+    "startCherryPick": "Cherry-pick"
+  },
+  "actions": {
+    "pick": "Pick",
+    "reword": "Reformuler",
+    "edit": "Modifier",
+    "squash": "Squash",
+    "fixup": "Fixup",
+    "drop": "Abandonner"
+  },
+  "row": {
+    "dragToReorder": "Faites glisser pour réorganiser",
+    "messagePlaceholder": "Nouveau message de commit"
+  },
+  "toast": {
+    "baseRequired": "Saisissez une référence de base (par ex. HEAD~5 ou une branche)",
+    "rootCommit": "Impossible de squasher une plage commençant au commit racine."
+  }
+}

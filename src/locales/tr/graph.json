@@ -1,0 +1,180 @@
+{
+  "columns": {
+    "refs": "Dal / etiket",
+    "graph": "Grafik",
+    "sha": "SHA",
+    "when": "Ne zaman"
+  },
+  "showColumns": "Sütunları göster",
+  "columnMenu": {
+    "sha": "SHA",
+    "when": "Ne zaman",
+    "timeIndicators": "Zaman göstergeleri",
+    "mergeIndicators": "Birleştirme göstergeleri"
+  },
+  "empty": {
+    "title": "Henüz commit yok",
+    "body": "Geçmişin burada görünmesi için ilk commit'inizi yapın."
+  },
+  "loadingMore": "Daha fazla commit yükleniyor…",
+  "commitRow": {
+    "hiddenRefs": "+{count} daha",
+    "mergeCommit": "Birleştirme commit'i"
+  },
+  "branchInput": {
+    "placeholder": "Dal adı girin"
+  },
+  "commitMenu": {
+    "checkout": "Commit'i Checkout Yap",
+    "createBranch": "Burada Dal Oluştur",
+    "mergeBranchIntoCurrent": "{branch} dalını {current} dalına birleştir",
+    "rebaseCurrentOntoBranch": "{current} dalını {branch} üzerine rebase yap",
+    "deleteBranch": "{branch} dalını sil",
+    "cherryPick": "Cherry Pick",
+    "revert": "Commit'i Geri Al",
+    "mergeIntoCurrent": "Mevcut Dala Birleştir",
+    "merge": "Birleştir",
+    "squashMerge": "Squash birleştirme",
+    "rebaseFromHere": "Buradan Rebase Yap",
+    "interactiveRebase": "Buradan Etkileşimli Rebase",
+    "resetToHere": "Mevcut Dalı Buraya Sıfırla",
+    "resetSoft": "Soft",
+    "resetMixed": "Mixed",
+    "resetHard": "Hard",
+    "copySha": "SHA'yı Kopyala",
+    "openOnGithub": "GitHub'da Aç",
+    "hideAuthor": "{name} yazarının commit'lerini gizle",
+    "cherryPickCount": "{count} commit'i cherry-pick et…",
+    "squashCount": "{count} commit'i squash et…",
+    "rebaseSelection": "Seçili commit'leri rebase et…",
+    "clearSelection": "Seçimi Temizle",
+    "compareSelection": "Seçili commit'leri karşılaştır",
+    "copyTagName": "Etiket Adını Kopyala"
+  },
+  "branchMenu": {
+    "checkout": "Checkout",
+    "checkoutLocal": "Yerel Dalı Checkout Yap",
+    "createBranch": "Burada Dal Oluştur",
+    "createWorktree": "Daldan Worktree Oluştur",
+    "mergeIntoCurrent": "Mevcut Dala Birleştir",
+    "rebaseCurrentOntoThis": "Mevcut Dalı Bunun Üzerine Rebase Yap",
+    "interactiveRebaseOntoThis": "Bunun Üzerine Etkileşimli Rebase…",
+    "interactiveRebaseCurrentOntoBranch": "{current} dalını {branch} üzerine etkileşimli rebase yap…",
+    "cherryPickTip": "Tip Commit'ini Cherry Pick Yap",
+    "copyBranchName": "Dal Adını Kopyala",
+    "copyTipSha": "Tip Commit SHA'sını Kopyala",
+    "copyCommitLink": "GitHub'daki Commit Bağlantısını Kopyala",
+    "copyBranchLink": "GitHub'daki Dal Bağlantısını Kopyala",
+    "copy": "Kopyala",
+    "compareWithCurrent": "Mevcut Dalla Karşılaştır",
+    "setUpstream": "Upstream Ayarla…",
+    "rename": "Yeniden Adlandır…",
+    "pin": "Favorilere Sabitle",
+    "unpin": "Favorilerden Çıkar",
+    "createTag": "Burada Etiket Oluştur…",
+    "deleteRemote": "Uzak Dalı Sil",
+    "delete": "Dalı Sil",
+    "rebaseSelectionOnto": "{count} commit'i bu dala rebase et",
+    "solo": "Solo",
+    "stopSolo": "Solo modunu durdur"
+  },
+  "stashMenu": {
+    "apply": "Stash'i Uygula",
+    "pop": "Stash'i Pop Yap",
+    "delete": "Stash'i Sil",
+    "editMessage": "Stash mesajını düzenle"
+  },
+  "stashRow": {
+    "wipOn": "{branch} üzerinde WIP",
+    "wip": "WIP",
+    "unknownBase": "bilinmeyen temel",
+    "hint": "temel {sha} · görünüm dışında",
+    "hintWithSubject": "temel {sha} · {subject} · görünüm dışında",
+    "title": "Stash {base} üzerinde oluşturuldu. Bu commit yüklenen pencerede değil (daha fazla commit yükleyin) veya amend/rebase ile yeniden yazılmış — bu durumda stash'i ardıl commit'e elle uygulayın.",
+    "titleWithSubject": "Stash {base} üzerinde, “{subject}” olarak oluşturuldu. Bu commit yüklenen pencerede değil (daha fazla commit yükleyin) veya amend/rebase ile yeniden yazılmış — bu durumda stash'i ardıl commit'e elle uygulayın.",
+    "boxTitleNoBase": "Stash (bilinmeyen temel)",
+    "boxTitle": "{sha} üzerinde stash",
+    "boxTitleOutsideView": "{sha} üzerinde stash — yüklenen görünümün dışında",
+    "boxTitleOutsideViewWithSubject": "{sha} üzerinde stash “{subject}” — yüklenen görünümün dışında"
+  },
+  "pendingRow": {
+    "messagePlaceholder": "Commit mesajı",
+    "worktreeOn": "{branch} üzerinde",
+    "status": {
+      "modified": "Değiştirildi",
+      "added": "Eklendi",
+      "deleted": "Silindi",
+      "renamed": "Yeniden adlandırıldı",
+      "copied": "Kopyalandı",
+      "conflicted": "Çakışmalı",
+      "ignored": "Yok sayıldı"
+    }
+  },
+  "toast": {
+    "copiedSha": "SHA panoya kopyalandı",
+    "openingOnGithub": "Commit GitHub'da açılıyor",
+    "noGithubRemote": "Bu depo için yapılandırılmış GitHub uzak deposu yok",
+    "clipboardUnavailable": "Pano kullanılamıyor",
+    "copyFailed": "Panoya kopyalanamadı",
+    "copied": "{target} kopyalandı",
+    "selectionNotLoaded": "Seçili commit'lerden bazıları yüklenmedi.",
+    "linearRangeRequired": "Geçerli dalda bitişik ve doğrusal bir aralık seçin.",
+    "rebaseFromHead": "Seçili aralık geçerli dalın ucunu içermelidir.",
+    "rootCommitRange": "Kök commit ile başlayan bir aralık rebase edilemez."
+  },
+  "copyTarget": {
+    "branchName": "dal adı",
+    "commitSha": "commit SHA'sı",
+    "link": "bağlantı",
+    "tagName": "etiket adı"
+  },
+  "timeMarkers": {
+    "hour1": "1 saat önce",
+    "hours2": "2 saat önce",
+    "hours6": "6 saat önce",
+    "day1": "bir gün önce",
+    "days2": "2 gün önce",
+    "week1": "bir hafta önce",
+    "weeks2": "2 hafta önce",
+    "month1": "bir ay önce",
+    "months2": "2 ay önce",
+    "months3": "3 ay önce",
+    "months6": "6 ay önce",
+    "year1": "bir yıl önce",
+    "years2": "2 yıl önce",
+    "years5": "5 yıl önce"
+  },
+  "conflictBanner": {
+    "merge": "{count} dosya çakışması {target} dalına birleştirilmeye çalışılırken bulundu",
+    "rebase": "{count} dosya çakışması rebase sırasında bulundu",
+    "cherryPick": "{count} dosya çakışması {target} üzerine cherry-pick uygulanmaya çalışılırken bulundu",
+    "revert": "{count} dosya çakışması {target} üzerindeki değişiklikler geri alınmaya çalışılırken bulundu",
+    "pending": "{target} içinde {count} çözülmemiş çakışma"
+  },
+  "viewMenu": {
+    "title": "Görünüm seçenekleri",
+    "heading": "Commit görünümü",
+    "onlyMyWork": "Yalnızca benim işim",
+    "hiddenAuthors": "Yazar commit'lerini gizle",
+    "noAuthors": "Görünümde yazar yok",
+    "clearHiddenAuthors": "Tüm yazarları göster",
+    "resetFilters": "Görünüm filtrelerini sıfırla",
+    "showHiddenBranches": "Gizli dalları göster ({count})",
+    "stopSoloing": "Solo modunu durdur ({count})",
+    "showHiddenRefs": "{count} gizli etiket/uzak depo göster"
+  },
+  "emptyFiltered": {
+    "title": "Görünüm filtreleriyle eşleşen commit yok",
+    "body": "Filtreleriniz yüklenen tüm commit'leri gizliyor. Geçmişi yeniden görmek için sıfırlayın.",
+    "reset": "Filtreleri sıfırla"
+  },
+  "detachedHead": {
+    "title": "Ayrık HEAD",
+    "message": "Burada oluşturulan commit'ler hiçbir branch'e bağlı değildir.",
+    "createBranch": "Burada branch oluştur"
+  },
+  "prompts": {
+    "rebaseSelectionMessage": "Seçili commit'ler hangi dala rebase edilsin?"
+  },
+  "rebaseFromHere": "Geçerli dalı bu commit'e rebase et"
+}

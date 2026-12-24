@@ -1,0 +1,34 @@
+{
+  "dialog": {
+    "title": "Rebase interattivo",
+    "ariaLabel": "Rebase interattivo",
+    "onto": "Rebase su",
+    "basePlaceholder": "HEAD~5, main o SHA del commit",
+    "load": "Carica",
+    "commitsAfter": "{count} commit dopo {sha} | {count} commit dopo {sha}",
+    "warning": "Questo riscrive la cronologia dei commit. Riordina i commit trascinando, scegli un'azione per ogni riga, poi avvia il rebase.",
+    "loading": "Caricamento commit…",
+    "empty": "Inserisci un ref di base e carica i commit per costruire il piano di rebase.",
+    "start": "Avvia rebase",
+    "cherryPickTitle": "Esegui cherry-pick dei commit",
+    "cherryPickCount": "{count} commit selezionati",
+    "cherryPickWarning": "Questo riscrive il branch corrente applicando i commit selezionati in ordine. Potrebbero verificarsi conflitti.",
+    "startCherryPick": "Esegui cherry-pick"
+  },
+  "actions": {
+    "pick": "Pick",
+    "reword": "Reword",
+    "edit": "Edit",
+    "squash": "Squash",
+    "fixup": "Fixup",
+    "drop": "Drop"
+  },
+  "row": {
+    "dragToReorder": "Trascina per riordinare",
+    "messagePlaceholder": "Nuovo messaggio del commit"
+  },
+  "toast": {
+    "baseRequired": "Inserisci un ref di base (ad es. HEAD~5 o un branch)",
+    "rootCommit": "Impossibile eseguire squash su un intervallo che inizia dal commit radice."
+  }
+}

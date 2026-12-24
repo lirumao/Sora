@@ -1,0 +1,1173 @@
+@import 'tailwindcss';
+
+/*
+  Light-first "Apple Minimalist Pure White × Fresh Morandi" design system.
+  Pure white canvas, frosted surfaces, hairline borders, Apple Blue accents,
+  and 8 low-saturation Morandi/Macaron branch lane colors.
+
+  Theme palettes are applied via html[data-theme="…"] overrides.
+*/
+
+@theme {
+  --font-sans: 'Inter', 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Microsoft YaHei UI', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, monospace;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-card: 10px;
+  --radius: 8px;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-floating: 0 12px 32px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+  --transition-fast: 150ms ease-out;
+
+  /* Default palette — Pure White Light theme (also used before JS sets data-theme). */
+  --color-app: #ffffff;
+  --color-panel: #f7f7f8;
+  --color-panel-raised: #ffffff;
+  --color-elevated: #ffffff;
+  --color-glass: rgba(255, 255, 255, 0.86);
+  --color-popover: rgba(255, 255, 255, 0.86);
+  --color-hover: #efeff2;
+  --color-active: rgba(0, 122, 255, 0.08);
+
+  --color-border: rgba(0, 0, 0, 0.06);
+  --color-border-strong: rgba(0, 0, 0, 0.08);
+
+  --color-fg: #1d1d1f;
+  --color-fg-muted: #6e6e73;
+  --color-fg-subtle: #86868b;
+
+  --color-accent: #007aff;
+  --color-accent-hover: #0066d6;
+  --color-accent-strong: #0066d6;
+  --color-accent-soft: rgba(0, 122, 255, 0.08);
+
+  --color-success: #10b981;
+  --color-success-soft: rgba(16, 185, 129, 0.1);
+  --color-warning: #f59e0b;
+  --color-warning-soft: rgba(245, 158, 11, 0.1);
+  --color-danger: #f43f5e;
+  --color-danger-soft: rgba(244, 63, 94, 0.1);
+  --color-info: #007aff;
+  --color-info-soft: rgba(0, 122, 255, 0.08);
+
+  /* Commit Graph 8 Morandi / Macaron lane colors */
+  --color-lane-0: #3b9eff;
+  --color-lane-1: #34c78a;
+  --color-lane-2: #9b7bf7;
+  --color-lane-3: #f48c5f;
+  --color-lane-4: #ec6fa0;
+  --color-lane-5: #2cb5c0;
+  --color-lane-6: #e5a93b;
+  --color-lane-7: #7b8fa1;
+
+  --color-scrollbar-thumb: rgba(0, 0, 0, 0.12);
+  --color-scrollbar-thumb-hover: rgba(0, 0, 0, 0.24);
+
+  --hljs-keyword: #cf222e;
+  --hljs-string: #0a3069;
+  --hljs-number: #0550ae;
+  --hljs-comment: #6e6e73;
+  --hljs-title: #8250df;
+  --hljs-type: #953800;
+  --hljs-variable: #953800;
+  --hljs-meta: #0550ae;
+  --hljs-regexp: #0a3069;
+  --hljs-symbol: #0550ae;
+  --hljs-section: #8250df;
+  --hljs-tag: #116329;
+}
+
+:root,
+html[data-theme='light'],
+[data-theme='light'] {
+  color-scheme: light;
+
+  --color-app: #ffffff;
+  --color-panel: #f7f7f8;
+  --color-panel-raised: #ffffff;
+  --color-elevated: #ffffff;
+  --color-glass: rgba(255, 255, 255, 0.86);
+  --color-popover: rgba(255, 255, 255, 0.86);
+  --color-hover: #efeff2;
+  --color-active: rgba(0, 122, 255, 0.08);
+
+  --color-border: rgba(0, 0, 0, 0.06);
+  --color-border-strong: rgba(0, 0, 0, 0.08);
+
+  --color-fg: #1d1d1f;
+  --color-fg-muted: #6e6e73;
+  --color-fg-subtle: #86868b;
+
+  --color-accent: #007aff;
+  --color-accent-hover: #0066d6;
+  --color-accent-strong: #0066d6;
+  --color-accent-soft: rgba(0, 122, 255, 0.08);
+
+  --color-success: #10b981;
+  --color-success-soft: rgba(16, 185, 129, 0.1);
+  --color-warning: #f59e0b;
+  --color-warning-soft: rgba(245, 158, 11, 0.1);
+  --color-danger: #f43f5e;
+  --color-danger-soft: rgba(244, 63, 94, 0.1);
+  --color-info: #007aff;
+  --color-info-soft: rgba(0, 122, 255, 0.08);
+
+  --color-lane-0: #3b9eff;
+  --color-lane-1: #34c78a;
+  --color-lane-2: #9b7bf7;
+  --color-lane-3: #f48c5f;
+  --color-lane-4: #ec6fa0;
+  --color-lane-5: #2cb5c0;
+  --color-lane-6: #e5a93b;
+  --color-lane-7: #7b8fa1;
+
+  --color-scrollbar-thumb: rgba(0, 0, 0, 0.12);
+  --color-scrollbar-thumb-hover: rgba(0, 0, 0, 0.24);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-floating: 0 12px 32px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+
+  --hljs-keyword: #cf222e;
+  --hljs-string: #0a3069;
+  --hljs-number: #0550ae;
+  --hljs-comment: #6e6e73;
+  --hljs-title: #8250df;
+  --hljs-type: #953800;
+  --hljs-variable: #953800;
+  --hljs-meta: #0550ae;
+  --hljs-regexp: #0a3069;
+  --hljs-symbol: #0550ae;
+  --hljs-section: #8250df;
+  --hljs-tag: #116329;
+}
+
+[data-theme='default'] {
+  color-scheme: dark;
+
+  --color-app: #12151a;
+  --color-panel: #1b2028;
+  --color-panel-raised: #21262e;
+  --color-elevated: #262b33;
+  --color-glass: rgba(27, 32, 40, 0.86);
+  --color-popover: rgba(33, 38, 46, 0.92);
+  --color-hover: #2b313b;
+  --color-active: #323840;
+
+  --color-border: rgba(255, 255, 255, 0.06);
+  --color-border-strong: rgba(255, 255, 255, 0.12);
+
+  --color-fg: #e6edf3;
+  --color-fg-muted: #9198a1;
+  --color-fg-subtle: #6b7280;
+
+  --color-accent: #6e9fff;
+  --color-accent-hover: #4a82ff;
+  --color-accent-strong: #4a82ff;
+  --color-accent-soft: rgba(110, 159, 255, 0.16);
+
+  --color-success: #3fb950;
+  --color-success-soft: rgba(63, 185, 80, 0.14);
+  --color-warning: #f0883e;
+  --color-warning-soft: rgba(240, 136, 62, 0.14);
+  --color-danger: #f85149;
+  --color-danger-soft: rgba(248, 81, 73, 0.14);
+  --color-info: #58a6ff;
+  --color-info-soft: rgba(88, 166, 255, 0.14);
+
+  --color-lane-0: #3b9eff;
+  --color-lane-1: #34c78a;
+  --color-lane-2: #9b7bf7;
+  --color-lane-3: #f48c5f;
+  --color-lane-4: #ec6fa0;
+  --color-lane-5: #2cb5c0;
+  --color-lane-6: #e5a93b;
+  --color-lane-7: #7b8fa1;
+
+  --color-scrollbar-thumb: rgba(255, 255, 255, 0.1);
+  --color-scrollbar-thumb-hover: rgba(255, 255, 255, 0.2);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.24), 0 4px 12px rgba(0, 0, 0, 0.24);
+  --shadow-popover: 0 6px 20px rgba(0, 0, 0, 0.38), 0 1px 4px rgba(0, 0, 0, 0.24);
+  --shadow-floating: 0 16px 40px rgba(0, 0, 0, 0.48), 0 4px 12px rgba(0, 0, 0, 0.32);
+
+  --hljs-keyword: #ff7b72;
+  --hljs-string: #a5d6ff;
+  --hljs-number: #79c0ff;
+  --hljs-comment: #8b949e;
+  --hljs-title: #d2a8ff;
+  --hljs-type: #ffa657;
+  --hljs-variable: #ffa657;
+  --hljs-meta: #79c0ff;
+  --hljs-regexp: #a5d6ff;
+  --hljs-symbol: #79c0ff;
+  --hljs-section: #d2a8ff;
+  --hljs-tag: #7ee787;
+}
+
+[data-theme='dracula'] {
+  --color-app: #282a36;
+  --color-panel: #21222c;
+  --color-panel-raised: #343746;
+  --color-elevated: #3a3c4e;
+  --color-hover: #44475a;
+  --color-active: #4d5066;
+
+  --color-border: rgba(248, 248, 242, 0.08);
+  --color-border-strong: rgba(248, 248, 242, 0.16);
+
+  --color-fg: #f8f8f2;
+  --color-fg-muted: #b9bbbe;
+  --color-fg-subtle: #8b8d96;
+
+  --color-accent: #bd93f9;
+  --color-accent-strong: #a679e8;
+  --color-accent-soft: rgba(189, 147, 249, 0.18);
+
+  --color-success: #50fa7b;
+  --color-warning: #ffb86c;
+  --color-danger: #ff5555;
+  --color-info: #8be9fd;
+
+  --color-lane-0: #bd93f9;
+  --color-lane-1: #50fa7b;
+  --color-lane-2: #8be9fd;
+  --color-lane-3: #ffb86c;
+  --color-lane-4: #ff79c6;
+  --color-lane-5: #f1fa8c;
+  --color-lane-6: #6272a4;
+  --color-lane-7: #ff5555;
+
+  --color-scrollbar-thumb: rgba(248, 248, 242, 0.12);
+  --color-scrollbar-thumb-hover: rgba(248, 248, 242, 0.22);
+
+  --hljs-keyword: #ff79c6;
+  --hljs-string: #f1fa8c;
+  --hljs-number: #bd93f9;
+  --hljs-comment: #6272a4;
+  --hljs-title: #50fa7b;
+  --hljs-type: #8be9fd;
+  --hljs-variable: #ffb86c;
+  --hljs-meta: #8be9fd;
+  --hljs-regexp: #f1fa8c;
+  --hljs-symbol: #bd93f9;
+  --hljs-section: #50fa7b;
+  --hljs-tag: #ff79c6;
+}
+
+[data-theme='claude'] {
+  --color-app: #141413;
+  --color-panel: #1f1e1b;
+  --color-panel-raised: #252320;
+  --color-elevated: #30302e;
+  --color-hover: #3a3935;
+  --color-active: #44443f;
+
+  --color-border: rgba(250, 249, 245, 0.08);
+  --color-border-strong: rgba(250, 249, 245, 0.14);
+
+  --color-fg: #faf9f5;
+  --color-fg-muted: #b0aea5;
+  --color-fg-subtle: #87867f;
+
+  --color-accent: #d97757;
+  --color-accent-strong: #c96442;
+  --color-accent-soft: rgba(217, 119, 87, 0.18);
+
+  --color-success: #6abf8a;
+  --color-warning: #d4a054;
+  --color-danger: #e07070;
+  --color-info: #7eb8d4;
+
+  --color-lane-0: #c4a8e8;
+  --color-lane-1: #6abf8a;
+  --color-lane-2: #7eb8d4;
+  --color-lane-3: #d4a054;
+  --color-lane-4: #d48ab0;
+  --color-lane-5: #d4c068;
+  --color-lane-6: #68c4cc;
+  --color-lane-7: #e08888;
+
+  --color-scrollbar-thumb: rgba(250, 249, 245, 0.12);
+  --color-scrollbar-thumb-hover: rgba(250, 249, 245, 0.22);
+
+  --hljs-keyword: #e8927c;
+  --hljs-string: #c4b896;
+  --hljs-number: #a8c4d4;
+  --hljs-comment: #87867f;
+  --hljs-title: #c4a8e8;
+  --hljs-type: #d4a054;
+  --hljs-variable: #d4a054;
+  --hljs-meta: #a8c4d4;
+  --hljs-regexp: #c4b896;
+  --hljs-symbol: #a8c4d4;
+  --hljs-section: #c4a8e8;
+  --hljs-tag: #6abf8a;
+}
+
+[data-theme='tokyo-night'] {
+  --color-app: #1a1b26;
+  --color-panel: #16161e;
+  --color-panel-raised: #24283b;
+  --color-elevated: #292e42;
+  --color-hover: #2f354d;
+  --color-active: #414868;
+
+  --color-border: rgba(192, 202, 245, 0.08);
+  --color-border-strong: rgba(192, 202, 245, 0.16);
+
+  --color-fg: #c0caf5;
+  --color-fg-muted: #a9b1d6;
+  --color-fg-subtle: #737aa2;
+
+  --color-accent: #7aa2f7;
+  --color-accent-strong: #5e88e0;
+  --color-accent-soft: rgba(122, 162, 247, 0.16);
+
+  --color-success: #9ece6a;
+  --color-warning: #ff9e64;
+  --color-danger: #f7768e;
+  --color-info: #7dcfff;
+
+  --color-lane-0: #bb9af7;
+  --color-lane-1: #9ece6a;
+  --color-lane-2: #7dcfff;
+  --color-lane-3: #ff9e64;
+  --color-lane-4: #f7768e;
+  --color-lane-5: #e0af68;
+  --color-lane-6: #73daca;
+  --color-lane-7: #7aa2f7;
+
+  --color-scrollbar-thumb: rgba(192, 202, 245, 0.12);
+  --color-scrollbar-thumb-hover: rgba(192, 202, 245, 0.22);
+
+  --hljs-keyword: #bb9af7;
+  --hljs-string: #9ece6a;
+  --hljs-number: #ff9e64;
+  --hljs-comment: #565f89;
+  --hljs-title: #7aa2f7;
+  --hljs-type: #7dcfff;
+  --hljs-variable: #e0af68;
+  --hljs-meta: #7dcfff;
+  --hljs-regexp: #9ece6a;
+  --hljs-symbol: #7aa2f7;
+  --hljs-section: #bb9af7;
+  --hljs-tag: #f7768e;
+}
+
+[data-theme='nord'] {
+  --color-app: #2e3440;
+  --color-panel: #292e39;
+  --color-panel-raised: #3b4252;
+  --color-elevated: #434c5e;
+  --color-hover: #434c5e;
+  --color-active: #4c566a;
+
+  --color-border: rgba(216, 222, 233, 0.08);
+  --color-border-strong: rgba(216, 222, 233, 0.16);
+
+  --color-fg: #eceff4;
+  --color-fg-muted: #b9c2d4;
+  --color-fg-subtle: #7b88a1;
+
+  --color-accent: #88c0d0;
+  --color-accent-strong: #8fbcbb;
+  --color-accent-soft: rgba(136, 192, 208, 0.18);
+
+  --color-success: #a3be8c;
+  --color-warning: #ebcb8b;
+  --color-danger: #bf616a;
+  --color-info: #81a1c1;
+
+  --color-lane-0: #b48ead;
+  --color-lane-1: #a3be8c;
+  --color-lane-2: #88c0d0;
+  --color-lane-3: #ebcb8b;
+  --color-lane-4: #d08770;
+  --color-lane-5: #81a1c1;
+  --color-lane-6: #8fbcbb;
+  --color-lane-7: #bf616a;
+
+  --color-scrollbar-thumb: rgba(216, 222, 233, 0.12);
+  --color-scrollbar-thumb-hover: rgba(216, 222, 233, 0.22);
+
+  --hljs-keyword: #81a1c1;
+  --hljs-string: #a3be8c;
+  --hljs-number: #b48ead;
+  --hljs-comment: #616e88;
+  --hljs-title: #88c0d0;
+  --hljs-type: #8fbcbb;
+  --hljs-variable: #d8dee9;
+  --hljs-meta: #5e81ac;
+  --hljs-regexp: #ebcb8b;
+  --hljs-symbol: #81a1c1;
+  --hljs-section: #88c0d0;
+  --hljs-tag: #81a1c1;
+}
+
+[data-theme='gruvbox'] {
+  --color-app: #282828;
+  --color-panel: #1d2021;
+  --color-panel-raised: #3c3836;
+  --color-elevated: #3c3836;
+  --color-hover: #504945;
+  --color-active: #665c54;
+
+  --color-border: rgba(235, 219, 178, 0.08);
+  --color-border-strong: rgba(235, 219, 178, 0.16);
+
+  --color-fg: #ebdbb2;
+  --color-fg-muted: #bdae93;
+  --color-fg-subtle: #928374;
+
+  --color-accent: #fabd2f;
+  --color-accent-strong: #d79921;
+  --color-accent-soft: rgba(250, 189, 47, 0.18);
+
+  --color-success: #b8bb26;
+  --color-warning: #fe8019;
+  --color-danger: #fb4934;
+  --color-info: #83a598;
+
+  --color-lane-0: #d3869b;
+  --color-lane-1: #b8bb26;
+  --color-lane-2: #83a598;
+  --color-lane-3: #fe8019;
+  --color-lane-4: #fabd2f;
+  --color-lane-5: #8ec07c;
+  --color-lane-6: #fb4934;
+  --color-lane-7: #d3869b;
+
+  --color-scrollbar-thumb: rgba(235, 219, 178, 0.12);
+  --color-scrollbar-thumb-hover: rgba(235, 219, 178, 0.22);
+
+  --hljs-keyword: #fb4934;
+  --hljs-string: #b8bb26;
+  --hljs-number: #d3869b;
+  --hljs-comment: #928374;
+  --hljs-title: #fabd2f;
+  --hljs-type: #83a598;
+  --hljs-variable: #fe8019;
+  --hljs-meta: #83a598;
+  --hljs-regexp: #b8bb26;
+  --hljs-symbol: #83a598;
+  --hljs-section: #fabd2f;
+  --hljs-tag: #8ec07c;
+}
+
+[data-theme='rose-pine'] {
+  --color-app: #191724;
+  --color-panel: #1f1d2e;
+  --color-panel-raised: #26233a;
+  --color-elevated: #26233a;
+  --color-hover: #2a273f;
+  --color-active: #403d52;
+
+  --color-border: rgba(224, 222, 244, 0.08);
+  --color-border-strong: rgba(224, 222, 244, 0.16);
+
+  --color-fg: #e0def4;
+  --color-fg-muted: #908caa;
+  --color-fg-subtle: #6e6a86;
+
+  --color-accent: #c4a7e7;
+  --color-accent-strong: #b18fd6;
+  --color-accent-soft: rgba(196, 167, 231, 0.18);
+
+  --color-success: #9ccfd8;
+  --color-warning: #f6c177;
+  --color-danger: #eb6f92;
+  --color-info: #31748f;
+
+  --color-lane-0: #c4a7e7;
+  --color-lane-1: #9ccfd8;
+  --color-lane-2: #ebbcba;
+  --color-lane-3: #f6c177;
+  --color-lane-4: #eb6f92;
+  --color-lane-5: #31748f;
+  --color-lane-6: #908caa;
+  --color-lane-7: #ebbcba;
+
+  --color-scrollbar-thumb: rgba(224, 222, 244, 0.12);
+  --color-scrollbar-thumb-hover: rgba(224, 222, 244, 0.22);
+
+  --hljs-keyword: #eb6f92;
+  --hljs-string: #f6c177;
+  --hljs-number: #ebbcba;
+  --hljs-comment: #6e6a86;
+  --hljs-title: #9ccfd8;
+  --hljs-type: #c4a7e7;
+  --hljs-variable: #ebbcba;
+  --hljs-meta: #31748f;
+  --hljs-regexp: #f6c177;
+  --hljs-symbol: #9ccfd8;
+  --hljs-section: #c4a7e7;
+  --hljs-tag: #eb6f92;
+}
+
+[data-theme='one-dark'] {
+  --color-app: #282c34;
+  --color-panel: #21252b;
+  --color-panel-raised: #2c313a;
+  --color-elevated: #333842;
+  --color-hover: #3a404b;
+  --color-active: #444b57;
+
+  --color-border: rgba(171, 178, 191, 0.1);
+  --color-border-strong: rgba(171, 178, 191, 0.18);
+
+  --color-fg: #abb2bf;
+  --color-fg-muted: #8b94a3;
+  --color-fg-subtle: #5c6370;
+
+  --color-accent: #61afef;
+  --color-accent-strong: #4d9fe0;
+  --color-accent-soft: rgba(97, 175, 239, 0.18);
+
+  --color-success: #98c379;
+  --color-warning: #e5c07b;
+  --color-danger: #e06c75;
+  --color-info: #56b6c2;
+
+  --color-lane-0: #c678dd;
+  --color-lane-1: #98c379;
+  --color-lane-2: #61afef;
+  --color-lane-3: #e5c07b;
+  --color-lane-4: #e06c75;
+  --color-lane-5: #56b6c2;
+  --color-lane-6: #d19a66;
+  --color-lane-7: #be5046;
+
+  --color-scrollbar-thumb: rgba(171, 178, 191, 0.12);
+  --color-scrollbar-thumb-hover: rgba(171, 178, 191, 0.22);
+
+  --hljs-keyword: #c678dd;
+  --hljs-string: #98c379;
+  --hljs-number: #d19a66;
+  --hljs-comment: #5c6370;
+  --hljs-title: #61afef;
+  --hljs-type: #e5c07b;
+  --hljs-variable: #e06c75;
+  --hljs-meta: #56b6c2;
+  --hljs-regexp: #98c379;
+  --hljs-symbol: #61afef;
+  --hljs-section: #e06c75;
+  --hljs-tag: #e06c75;
+}
+
+[data-theme='solarized-light'] {
+  --color-app: #fdf6e3;
+  --color-panel: #eee8d5;
+  --color-panel-raised: #fdf6e3;
+  --color-elevated: #e6dfca;
+  --color-hover: #e6dfca;
+  --color-active: #d9d2bd;
+
+  --color-border: rgba(101, 123, 131, 0.18);
+  --color-border-strong: rgba(101, 123, 131, 0.3);
+
+  --color-fg: #586e75;
+  --color-fg-muted: #657b83;
+  --color-fg-subtle: #93a1a1;
+
+  --color-accent: #268bd2;
+  --color-accent-strong: #1f74b0;
+  --color-accent-soft: rgba(38, 139, 210, 0.14);
+
+  --color-success: #859900;
+  --color-warning: #cb4b16;
+  --color-danger: #dc322f;
+  --color-info: #2aa198;
+
+  --color-lane-0: #6c71c4;
+  --color-lane-1: #859900;
+  --color-lane-2: #268bd2;
+  --color-lane-3: #cb4b16;
+  --color-lane-4: #d33682;
+  --color-lane-5: #b58900;
+  --color-lane-6: #2aa198;
+  --color-lane-7: #dc322f;
+
+  --color-scrollbar-thumb: rgba(88, 110, 117, 0.2);
+  --color-scrollbar-thumb-hover: rgba(88, 110, 117, 0.34);
+
+  --hljs-keyword: #859900;
+  --hljs-string: #2aa198;
+  --hljs-number: #d33682;
+  --hljs-comment: #93a1a1;
+  --hljs-title: #268bd2;
+  --hljs-type: #b58900;
+  --hljs-variable: #cb4b16;
+  --hljs-meta: #268bd2;
+  --hljs-regexp: #2aa198;
+  --hljs-symbol: #268bd2;
+  --hljs-section: #6c71c4;
+  --hljs-tag: #268bd2;
+}
+
+/*
+  Custom palette: only the base colors are user-picked (`--custom-*`, set
+  inline by applyTheme.ts). Everything else is derived so any combination of
+  colors still yields a consistent hierarchy.
+*/
+[data-theme='custom'] {
+  --color-app: var(--custom-app, #12151a);
+  --color-panel: var(--custom-panel, #1b2028);
+  --color-panel-raised: color-mix(in srgb, var(--color-panel) 88%, var(--color-fg));
+  --color-elevated: color-mix(in srgb, var(--color-panel) 78%, var(--color-fg));
+  --color-hover: color-mix(in srgb, var(--color-panel) 70%, var(--color-fg));
+  --color-active: color-mix(in srgb, var(--color-panel) 62%, var(--color-fg));
+
+  --color-border: color-mix(in srgb, var(--color-fg) 9%, transparent);
+  --color-border-strong: color-mix(in srgb, var(--color-fg) 18%, transparent);
+
+  --color-fg: var(--custom-fg, #e6edf3);
+  --color-fg-muted: color-mix(in srgb, var(--color-fg) 62%, var(--color-app));
+  --color-fg-subtle: color-mix(in srgb, var(--color-fg) 44%, var(--color-app));
+
+  --color-accent: var(--custom-accent, #6e9fff);
+  --color-accent-strong: color-mix(in srgb, var(--color-accent) 82%, var(--color-app));
+  --color-accent-soft: color-mix(in srgb, var(--color-accent) 16%, transparent);
+
+  --color-success: var(--custom-success, #3fb950);
+  --color-warning: var(--custom-warning, #f0883e);
+  --color-danger: var(--custom-danger, #f85149);
+  --color-info: var(--color-accent);
+
+  --color-lane-0: var(--color-accent);
+  --color-lane-1: var(--color-success);
+  --color-lane-2: color-mix(in srgb, var(--color-accent) 55%, var(--color-fg));
+  --color-lane-3: var(--color-warning);
+  --color-lane-4: color-mix(in srgb, var(--color-danger) 55%, var(--color-fg));
+  --color-lane-5: color-mix(in srgb, var(--color-warning) 55%, var(--color-fg));
+  --color-lane-6: color-mix(in srgb, var(--color-accent) 45%, var(--color-success));
+  --color-lane-7: var(--color-danger);
+
+  --color-scrollbar-thumb: color-mix(in srgb, var(--color-fg) 12%, transparent);
+  --color-scrollbar-thumb-hover: color-mix(in srgb, var(--color-fg) 22%, transparent);
+
+  --hljs-keyword: var(--color-danger);
+  --hljs-string: var(--color-success);
+  --hljs-number: color-mix(in srgb, var(--color-accent) 70%, var(--color-fg));
+  --hljs-comment: var(--color-fg-muted);
+  --hljs-title: var(--color-accent);
+  --hljs-type: var(--color-warning);
+  --hljs-variable: var(--color-warning);
+  --hljs-meta: var(--color-accent);
+  --hljs-regexp: var(--color-success);
+  --hljs-symbol: var(--color-accent);
+  --hljs-section: var(--color-accent);
+  --hljs-tag: var(--color-success);
+
+  --color-glass: color-mix(in srgb, var(--color-panel-raised) 86%, transparent);
+  --color-popover: color-mix(in srgb, var(--color-panel-raised) 92%, transparent);
+  --color-accent-hover: var(--color-accent-strong);
+  --color-success-soft: color-mix(in srgb, var(--color-success) 14%, transparent);
+  --color-warning-soft: color-mix(in srgb, var(--color-warning) 14%, transparent);
+  --color-danger-soft: color-mix(in srgb, var(--color-danger) 14%, transparent);
+  --color-info-soft: color-mix(in srgb, var(--color-info) 14%, transparent);
+}
+
+/*
+  Derived surface, semantic-soft, and shadow tokens for alternative dark themes
+  and solarized-light so none inherit light-mode shadows or glass tints.
+*/
+[data-theme='dracula'],
+[data-theme='claude'],
+[data-theme='tokyo-night'],
+[data-theme='nord'],
+[data-theme='gruvbox'],
+[data-theme='rose-pine'],
+[data-theme='one-dark'] {
+  color-scheme: dark;
+  --color-glass: color-mix(in srgb, var(--color-panel-raised) 86%, transparent);
+  --color-popover: color-mix(in srgb, var(--color-panel-raised) 92%, transparent);
+  --color-accent-hover: var(--color-accent-strong);
+  --color-success-soft: color-mix(in srgb, var(--color-success) 14%, transparent);
+  --color-warning-soft: color-mix(in srgb, var(--color-warning) 14%, transparent);
+  --color-danger-soft: color-mix(in srgb, var(--color-danger) 14%, transparent);
+  --color-info-soft: color-mix(in srgb, var(--color-info) 14%, transparent);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.24), 0 4px 12px rgba(0, 0, 0, 0.24);
+  --shadow-popover: 0 6px 20px rgba(0, 0, 0, 0.38), 0 1px 4px rgba(0, 0, 0, 0.24);
+  --shadow-floating: 0 16px 40px rgba(0, 0, 0, 0.48), 0 4px 12px rgba(0, 0, 0, 0.32);
+}
+
+[data-theme='solarized-light'] {
+  color-scheme: light;
+  --color-glass: color-mix(in srgb, var(--color-panel-raised) 88%, transparent);
+  --color-popover: color-mix(in srgb, var(--color-panel-raised) 94%, transparent);
+  --color-accent-hover: var(--color-accent-strong);
+  --color-success-soft: color-mix(in srgb, var(--color-success) 12%, transparent);
+  --color-warning-soft: color-mix(in srgb, var(--color-warning) 12%, transparent);
+  --color-danger-soft: color-mix(in srgb, var(--color-danger) 12%, transparent);
+  --color-info-soft: color-mix(in srgb, var(--color-info) 12%, transparent);
+}
+
+/*
+  Syntax palettes (Settings > Appearance > Code colors). They override the
+  theme's `--hljs-*` tokens for the diff/blame code only, so the app theme and
+  the code colors can be chosen independently. Declared after the theme blocks
+  so equal-specificity attribute selectors win by source order.
+*/
+[data-syntax='gitkraken'] {
+  --hljs-keyword: #569cd6;
+  --hljs-string: #ce9178;
+  --hljs-number: #b5cea8;
+  --hljs-comment: #6a9955;
+  --hljs-title: #dcdcaa;
+  --hljs-type: #4ec9b0;
+  --hljs-variable: #9cdcfe;
+  --hljs-meta: #c586c0;
+  --hljs-regexp: #d16969;
+  --hljs-symbol: #b5cea8;
+  --hljs-section: #dcdcaa;
+  --hljs-tag: #569cd6;
+}
+
+[data-syntax='github-dark'] {
+  --hljs-keyword: #ff7b72;
+  --hljs-string: #a5d6ff;
+  --hljs-number: #79c0ff;
+  --hljs-comment: #8b949e;
+  --hljs-title: #d2a8ff;
+  --hljs-type: #ffa657;
+  --hljs-variable: #ffa657;
+  --hljs-meta: #79c0ff;
+  --hljs-regexp: #a5d6ff;
+  --hljs-symbol: #79c0ff;
+  --hljs-section: #d2a8ff;
+  --hljs-tag: #7ee787;
+}
+
+[data-syntax='one-dark'] {
+  --hljs-keyword: #c678dd;
+  --hljs-string: #98c379;
+  --hljs-number: #d19a66;
+  --hljs-comment: #7f848e;
+  --hljs-title: #61afef;
+  --hljs-type: #e5c07b;
+  --hljs-variable: #e06c75;
+  --hljs-meta: #56b6c2;
+  --hljs-regexp: #98c379;
+  --hljs-symbol: #56b6c2;
+  --hljs-section: #e06c75;
+  --hljs-tag: #e06c75;
+}
+
+[data-syntax='dracula'] {
+  --hljs-keyword: #ff79c6;
+  --hljs-string: #f1fa8c;
+  --hljs-number: #bd93f9;
+  --hljs-comment: #7c82a8;
+  --hljs-title: #50fa7b;
+  --hljs-type: #8be9fd;
+  --hljs-variable: #f8f8f2;
+  --hljs-meta: #ff79c6;
+  --hljs-regexp: #ff5555;
+  --hljs-symbol: #f1fa8c;
+  --hljs-section: #bd93f9;
+  --hljs-tag: #ff79c6;
+}
+
+[data-syntax='monokai'] {
+  --hljs-keyword: #f92672;
+  --hljs-string: #e6db74;
+  --hljs-number: #ae81ff;
+  --hljs-comment: #8c8a7a;
+  --hljs-title: #a6e22e;
+  --hljs-type: #66d9ef;
+  --hljs-variable: #f8f8f2;
+  --hljs-meta: #f92672;
+  --hljs-regexp: #e6db74;
+  --hljs-symbol: #ae81ff;
+  --hljs-section: #a6e22e;
+  --hljs-tag: #f92672;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html,
+  body,
+  #app {
+    height: 100%;
+    margin: 0;
+  }
+
+  body {
+    background-color: var(--color-app);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  ::selection {
+    background: var(--color-accent-soft);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-scrollbar-thumb);
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+    transition: background var(--transition-fast);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-scrollbar-thumb-hover);
+    background-clip: padding-box;
+  }
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
+
+@layer utilities {
+  .sora-glass {
+    background-color: var(--color-glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .sora-card {
+    background-color: var(--color-panel-raised);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+  .sora-popover {
+    background-color: var(--color-popover);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-popover);
+  }
+  .sora-transition {
+    transition:
+      background-color var(--transition-fast),
+      border-color var(--transition-fast),
+      color var(--transition-fast),
+      box-shadow var(--transition-fast),
+      opacity var(--transition-fast);
+  }
+  .app-drag {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  /* Tauri v2 draggable region (titleBarStyle Overlay). Dragging is driven
+     natively by the `data-tauri-drag-region` attribute — Tauri only treats
+     the element carrying the attribute as a drag handle, so interactive
+     children (buttons, inputs) keep receiving clicks.
+     NOTE: do NOT add `app-region: drag` / `-webkit-app-region: drag` here:
+     that hands the whole area to the OS window manager and swallows clicks
+     on child buttons (see tauri-apps/tauri#9860). Buttons opt out via
+     `.app-no-drag` below as belt-and-suspenders.
+     `user-select: none` prevents text selection from hijacking the
+     drag (window moves a bit then "grabs"). */
+  [data-tauri-drag-region] {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  .app-no-drag {
+    -webkit-app-region: no-drag;
+    app-region: no-drag;
+  }
+  .focus-ring {
+    outline: none;
+  }
+  .focus-ring:focus-visible {
+    box-shadow: 0 0 0 2px var(--color-app), 0 0 0 4px var(--color-accent);
+  }
+  /* Dims a subtree while a git action runs (see useProcessingLock); `inert`
+     blocks keyboard/pointer input alongside this pointer-events guard. */
+  .processing-lock {
+    opacity: 0.45;
+    pointer-events: none;
+    transition: opacity 150ms ease;
+  }
+
+  @keyframes pop-in {
+    from {
+      opacity: 0;
+      transform: scale(0.96) translateY(-2px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .animate-pop[data-state='open'],
+  .animate-pop[data-state='delayed-open'] {
+    animation: pop-in 0.15s ease-out;
+    transform-origin: var(--reka-tooltip-content-transform-origin, top);
+  }
+}
+
+.splitpanes--vertical > .splitpanes__splitter {
+  width: 1px;
+  background: var(--color-border);
+  position: relative;
+  transition: background 0.15s ease;
+}
+.splitpanes--vertical > .splitpanes__splitter::before {
+  content: '';
+  position: absolute;
+  inset: 0 -3px;
+  z-index: 10;
+}
+.splitpanes--vertical > .splitpanes__splitter:hover,
+.splitpanes--dragging .splitpanes__splitter {
+  background: var(--color-accent-strong);
+}
+
+.splitpanes--vertical.splitpanes--collapse-hint-left
+  > .splitpanes__pane:first-child
+  + .splitpanes__splitter,
+.splitpanes--vertical.splitpanes--collapse-hint-left.splitpanes--dragging
+  > .splitpanes__pane:first-child
+  + .splitpanes__splitter {
+  background: var(--color-success);
+}
+
+.splitpanes--vertical.splitpanes--collapse-hint-left > .splitpanes__pane:first-child {
+  box-shadow: inset -2px 0 0 var(--color-success);
+}
+
+.splitpanes--vertical.splitpanes--collapse-hint-right
+  > .splitpanes__splitter:has(+ .splitpanes__pane:last-child),
+.splitpanes--vertical.splitpanes--collapse-hint-right.splitpanes--dragging
+  > .splitpanes__splitter:has(+ .splitpanes__pane:last-child) {
+  background: var(--color-success);
+}
+
+.splitpanes--vertical.splitpanes--collapse-hint-right > .splitpanes__pane:last-child {
+  box-shadow: inset 2px 0 0 var(--color-success);
+}
+.splitpanes--horizontal > .splitpanes__splitter {
+  height: 1px;
+  background: var(--color-border);
+  position: relative;
+  transition: background 0.15s ease;
+}
+.splitpanes--horizontal > .splitpanes__splitter::before {
+  content: '';
+  position: absolute;
+  inset: -3px 0;
+  z-index: 10;
+}
+.splitpanes--horizontal > .splitpanes__splitter:hover,
+.splitpanes--horizontal.splitpanes--dragging > .splitpanes__splitter {
+  background: var(--color-accent-strong);
+}
+.working-tree-split.splitpanes--horizontal {
+  min-height: 0;
+}
+.graph-terminal-split.splitpanes--horizontal {
+  min-height: 0;
+}
+.splitpanes__pane {
+  transition: none;
+}
+/* Skips the library's 0.2s width transition (`.splitpanes--ready
+   .splitpanes__pane` wins over the rule above on specificity) for
+   automatic sidebar toggles only; manual toggles keep animating. */
+.splitpanes--instant.splitpanes--ready .splitpanes__pane {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.diff-view .hljs,
+.conflict-view .hljs {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+/*
+  Editor preferences (Settings > View > Editor) drive the code typography in
+  diffs and blame. The variables are set on <html> by `applyEditorAppearance`;
+  the fallbacks keep the first paint correct before hydration.
+*/
+:root {
+  --editor-font-size: 11px;
+  --editor-line-height: 20px;
+  --editor-tab-size: 4;
+}
+
+.diff-view .diff-row {
+  font-family: var(--editor-font-family, var(--font-mono));
+  font-size: var(--editor-font-size, 11px);
+  line-height: var(--editor-line-height, 20px);
+  tab-size: var(--editor-tab-size, 4);
+}
+
+.diff-view .diff-code {
+  tab-size: var(--editor-tab-size, 4);
+}
+
+/* Filler side of an add/del row: diagonal hatch, GitKraken-style. */
+.diff-empty-hatch {
+  background-color: color-mix(in srgb, var(--color-panel) 40%, transparent);
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent 0 5px,
+    color-mix(in srgb, var(--color-fg-subtle) 22%, transparent) 5px 6px
+  );
+}
+
+.diff-gutter-surface {
+  background-color: var(--color-app);
+}
+
+.diff-gutter-surface-add {
+  background-color: color-mix(in srgb, var(--color-success) 12%, var(--color-app));
+}
+
+.diff-gutter-surface-del {
+  background-color: color-mix(in srgb, var(--color-danger) 12%, var(--color-app));
+}
+
+.diff-gutter-surface-hunk {
+  background-color: color-mix(in srgb, var(--color-info) 10%, var(--color-app));
+}
+
+.diff-view .diff-code.hljs .hljs-keyword,
+.diff-view .diff-code.hljs .hljs-selector-tag,
+.diff-view .diff-code.hljs .hljs-built_in,
+.conflict-view code.hljs .hljs-keyword,
+.conflict-view code.hljs .hljs-selector-tag,
+.conflict-view code.hljs .hljs-built_in {
+  color: var(--hljs-keyword);
+}
+
+.diff-view .diff-code.hljs .hljs-string,
+.diff-view .diff-code.hljs .hljs-attr,
+.diff-view .diff-code.hljs .hljs-attribute,
+.conflict-view code.hljs .hljs-string,
+.conflict-view code.hljs .hljs-attr,
+.conflict-view code.hljs .hljs-attribute {
+  color: var(--hljs-string);
+}
+
+.diff-view .diff-code.hljs .hljs-number,
+.diff-view .diff-code.hljs .hljs-literal,
+.conflict-view code.hljs .hljs-number,
+.conflict-view code.hljs .hljs-literal {
+  color: var(--hljs-number);
+}
+
+.diff-view .diff-code.hljs .hljs-comment,
+.diff-view .diff-code.hljs .hljs-quote,
+.conflict-view code.hljs .hljs-comment,
+.conflict-view code.hljs .hljs-quote {
+  color: var(--hljs-comment);
+  font-style: italic;
+}
+
+.diff-view .diff-code.hljs .hljs-title,
+.diff-view .diff-code.hljs .hljs-title.function_,
+.diff-view .diff-code.hljs .hljs-function .hljs-title,
+.conflict-view code.hljs .hljs-title,
+.conflict-view code.hljs .hljs-title.function_,
+.conflict-view code.hljs .hljs-function .hljs-title {
+  color: var(--hljs-title);
+}
+
+.diff-view .diff-code.hljs .hljs-type,
+.diff-view .diff-code.hljs .hljs-class .hljs-title,
+.conflict-view code.hljs .hljs-type,
+.conflict-view code.hljs .hljs-class .hljs-title {
+  color: var(--hljs-type);
+}
+
+.diff-view .diff-code.hljs .hljs-variable,
+.diff-view .diff-code.hljs .hljs-template-variable,
+.diff-view .diff-code.hljs .hljs-name,
+.conflict-view code.hljs .hljs-variable,
+.conflict-view code.hljs .hljs-template-variable,
+.conflict-view code.hljs .hljs-name {
+  color: var(--hljs-variable);
+}
+
+.diff-view .diff-code.hljs .hljs-meta,
+.diff-view .diff-code.hljs .hljs-meta .hljs-keyword,
+.conflict-view code.hljs .hljs-meta,
+.conflict-view code.hljs .hljs-meta .hljs-keyword {
+  color: var(--hljs-meta);
+}
+
+.diff-view .diff-code.hljs .hljs-regexp,
+.conflict-view code.hljs .hljs-regexp {
+  color: var(--hljs-regexp);
+}
+
+.diff-view .diff-code.hljs .hljs-symbol,
+.diff-view .diff-code.hljs .hljs-bullet,
+.conflict-view code.hljs .hljs-symbol,
+.conflict-view code.hljs .hljs-bullet {
+  color: var(--hljs-symbol);
+}
+
+.diff-view .diff-code.hljs .hljs-section,
+.diff-view .diff-code.hljs .hljs-selector-id,
+.conflict-view code.hljs .hljs-section,
+.conflict-view code.hljs .hljs-selector-id {
+  color: var(--hljs-section);
+  font-weight: 600;
+}
+
+.diff-view .diff-code.hljs .hljs-tag,
+.diff-view .diff-code.hljs .hljs-name,
+.conflict-view code.hljs .hljs-tag,
+.conflict-view code.hljs .hljs-name {
+  color: var(--hljs-tag);
+}
+
+.diff-view .diff-code.hljs .hljs-subst,
+.conflict-view code.hljs .hljs-subst {
+  color: var(--color-fg-muted);
+}
+
+.diff-view .diff-word-add,
+.diff-view .diff-word-del {
+  border-radius: 2px;
+  padding: 0 1px;
+  margin: 0 -1px;
+  color: inherit;
+}
+
+.diff-view .diff-word-add {
+  background: color-mix(in srgb, var(--color-success) 28%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-success) 35%, transparent);
+}
+
+.diff-view .diff-word-del {
+  background: color-mix(in srgb, var(--color-danger) 28%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-danger) 35%, transparent);
+}
+
+

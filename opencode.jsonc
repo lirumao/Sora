@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Stack: Tauri 2 + Vue 3 + TypeScript + Rust. package.json is the version source of truth.
+  "formatter": true,
+  "watcher": {
+    "ignore": ["target/**", "src-tauri/target/**", "src-tauri/gen/**", "dist/**", "out/**", "node_modules/**", "coverage/**", "worktrees/**"]
+  },
+  "permissions": [
+    { "action": "shell", "resource": "cargo *", "effect": "allow" },
+    { "action": "shell", "resource": "rustc *", "effect": "allow" },
+    { "action": "shell", "resource": "rustup *", "effect": "allow" },
+    { "action": "shell", "resource": "npx tauri *", "effect": "allow" },
+    { "action": "shell", "resource": "npm run *", "effect": "allow" },
+    { "action": "shell", "resource": "npm run sync-version *", "effect": "allow" }
+  ],
+  "instructions": ["AGENTS.md"]
+}

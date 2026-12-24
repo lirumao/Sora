@@ -1,0 +1,180 @@
+{
+  "columns": {
+    "refs": "Branch / tag",
+    "graph": "Grafo",
+    "sha": "SHA",
+    "when": "Quando"
+  },
+  "showColumns": "Mostra colonne",
+  "columnMenu": {
+    "sha": "SHA",
+    "when": "Quando",
+    "timeIndicators": "Indicatori temporali",
+    "mergeIndicators": "Indicatori di merge"
+  },
+  "empty": {
+    "title": "Nessun commit",
+    "body": "Crea il tuo primo commit per vedere la cronologia apparire qui."
+  },
+  "loadingMore": "Caricamento altri commit…",
+  "commitRow": {
+    "hiddenRefs": "+{count} altri",
+    "mergeCommit": "Commit di merge"
+  },
+  "branchInput": {
+    "placeholder": "Inserisci il nome del branch"
+  },
+  "commitMenu": {
+    "checkout": "Esegui checkout del commit",
+    "createBranch": "Crea branch qui",
+    "mergeBranchIntoCurrent": "Merge di {branch} in {current}",
+    "rebaseCurrentOntoBranch": "Rebase di {current} su {branch}",
+    "deleteBranch": "Elimina {branch}",
+    "cherryPick": "Cherry-pick",
+    "revert": "Revert del commit",
+    "mergeIntoCurrent": "Merge nel corrente",
+    "merge": "Merge",
+    "squashMerge": "Squash merge",
+    "rebaseFromHere": "Rebase da qui",
+    "interactiveRebase": "Rebase interattivo da qui",
+    "resetToHere": "Reimposta il branch corrente qui",
+    "resetSoft": "Soft",
+    "resetMixed": "Mixed",
+    "resetHard": "Hard",
+    "copySha": "Copia SHA",
+    "openOnGithub": "Apri su GitHub",
+    "hideAuthor": "Nascondi i commit di {name}",
+    "cherryPickCount": "Esegui cherry-pick di {count} commit…",
+    "squashCount": "Esegui squash di {count} commit…",
+    "rebaseSelection": "Esegui rebase dei commit selezionati…",
+    "clearSelection": "Deseleziona tutto",
+    "compareSelection": "Confronta i commit selezionati",
+    "copyTagName": "Copia nome del tag"
+  },
+  "branchMenu": {
+    "checkout": "Checkout",
+    "checkoutLocal": "Esegui checkout del branch locale",
+    "createBranch": "Crea branch qui",
+    "createWorktree": "Crea worktree dal branch",
+    "mergeIntoCurrent": "Merge nel corrente",
+    "rebaseCurrentOntoThis": "Esegui rebase del corrente su questo",
+    "interactiveRebaseOntoThis": "Rebase interattivo su questo…",
+    "interactiveRebaseCurrentOntoBranch": "Rebase interattivo di {current} su {branch}…",
+    "cherryPickTip": "Cherry-pick del commit di punta",
+    "copyBranchName": "Copia nome del branch",
+    "copyTipSha": "Copia SHA del commit di punta",
+    "copyCommitLink": "Copia link al commit su GitHub",
+    "copyBranchLink": "Copia link al branch su GitHub",
+    "copy": "Copia",
+    "compareWithCurrent": "Confronta con il corrente",
+    "setUpstream": "Imposta upstream…",
+    "rename": "Rinomina…",
+    "pin": "Fissa nei preferiti",
+    "unpin": "Rimuovi dai preferiti",
+    "createTag": "Crea tag qui…",
+    "deleteRemote": "Elimina branch remoto",
+    "delete": "Elimina branch",
+    "rebaseSelectionOnto": "Esegui rebase di {count} commit su questo branch",
+    "solo": "Solo",
+    "stopSolo": "Termina modalità Solo"
+  },
+  "stashMenu": {
+    "apply": "Applica stash",
+    "pop": "Pop stash",
+    "delete": "Elimina stash",
+    "editMessage": "Modifica messaggio dello stash"
+  },
+  "stashRow": {
+    "wipOn": "WIP su {branch}",
+    "wip": "WIP",
+    "unknownBase": "base sconosciuta",
+    "hint": "base {sha} · fuori vista",
+    "hintWithSubject": "base {sha} · {subject} · fuori vista",
+    "title": "Stash creato su {base}. Questo commit non è nella finestra caricata (carica altri commit) o è stato riscritto da amend/rebase — in tal caso applica lo stash manualmente sul commit successore.",
+    "titleWithSubject": "Stash creato su {base}, “{subject}”. Questo commit non è nella finestra caricata (carica altri commit) o è stato riscritto da amend/rebase — in tal caso applica lo stash manualmente sul commit successore.",
+    "boxTitleNoBase": "Stash (base sconosciuta)",
+    "boxTitle": "Stash su {sha}",
+    "boxTitleOutsideView": "Stash su {sha} — fuori dalla vista caricata",
+    "boxTitleOutsideViewWithSubject": "Stash su {sha} “{subject}” — fuori dalla vista caricata"
+  },
+  "pendingRow": {
+    "messagePlaceholder": "Messaggio del commit",
+    "worktreeOn": "su {branch}",
+    "status": {
+      "modified": "Modificato",
+      "added": "Aggiunto",
+      "deleted": "Eliminato",
+      "renamed": "Rinominato",
+      "copied": "Copiato",
+      "conflicted": "In conflitto",
+      "ignored": "Ignorato"
+    }
+  },
+  "toast": {
+    "copiedSha": "SHA copiato negli appunti",
+    "openingOnGithub": "Apertura del commit su GitHub",
+    "noGithubRemote": "Nessun remoto GitHub configurato per questo repository",
+    "clipboardUnavailable": "Gli appunti non sono disponibili",
+    "copyFailed": "Impossibile copiare negli appunti",
+    "copied": "Copiato {target}",
+    "selectionNotLoaded": "Alcuni commit selezionati non sono caricati.",
+    "linearRangeRequired": "Seleziona un intervallo contiguo e lineare sul branch corrente.",
+    "rebaseFromHead": "L'intervallo selezionato deve includere la punta del branch corrente.",
+    "rootCommitRange": "Non è possibile eseguire rebase su un intervallo che inizia dal commit radice."
+  },
+  "copyTarget": {
+    "branchName": "nome del branch",
+    "commitSha": "SHA del commit",
+    "link": "link",
+    "tagName": "nome del tag"
+  },
+  "timeMarkers": {
+    "hour1": "1 ora fa",
+    "hours2": "2 ore fa",
+    "hours6": "6 ore fa",
+    "day1": "un giorno fa",
+    "days2": "2 giorni fa",
+    "week1": "una settimana fa",
+    "weeks2": "2 settimane fa",
+    "month1": "un mese fa",
+    "months2": "2 mesi fa",
+    "months3": "3 mesi fa",
+    "months6": "6 mesi fa",
+    "year1": "un anno fa",
+    "years2": "2 anni fa",
+    "years5": "5 anni fa"
+  },
+  "conflictBanner": {
+    "merge": "{count} conflitto di file trovato durante il tentativo di merge in {target} | {count} conflitti di file trovati durante il tentativo di merge in {target}",
+    "rebase": "{count} conflitto di file trovato durante il rebase | {count} conflitti di file trovati durante il rebase",
+    "cherryPick": "{count} conflitto di file trovato durante il tentativo di cherry-pick su {target} | {count} conflitti di file trovati durante il tentativo di cherry-pick su {target}",
+    "revert": "{count} conflitto di file trovato durante il tentativo di revert delle modifiche su {target} | {count} conflitti di file trovati durante il tentativo di revert delle modifiche su {target}",
+    "pending": "{count} conflitto non risolto in {target} | {count} conflitti non risolti in {target}"
+  },
+  "viewMenu": {
+    "title": "Opzioni di visualizzazione",
+    "heading": "Vista commit",
+    "onlyMyWork": "Solo il mio lavoro",
+    "hiddenAuthors": "Nascondi commit di autori",
+    "noAuthors": "Nessun autore nella vista",
+    "clearHiddenAuthors": "Mostra tutti gli autori",
+    "resetFilters": "Ripristina filtri di visualizzazione",
+    "showHiddenBranches": "Mostra rami nascosti ({count})",
+    "stopSoloing": "Termina modalità Solo ({count})",
+    "showHiddenRefs": "Mostra {count} tag/remote nascosti"
+  },
+  "emptyFiltered": {
+    "title": "Nessun commit corrisponde ai filtri",
+    "body": "I filtri nascondono tutti i commit caricati. Ripristinali per rivedere la cronologia.",
+    "reset": "Ripristina filtri"
+  },
+  "detachedHead": {
+    "title": "HEAD scollegato",
+    "message": "I commit creati qui non appartengono a nessun branch.",
+    "createBranch": "Crea branch qui"
+  },
+  "prompts": {
+    "rebaseSelectionMessage": "Su quale branch eseguire il rebase dei commit selezionati?"
+  },
+  "rebaseFromHere": "Esegui rebase del branch corrente su questo commit"
+}

@@ -1,0 +1,180 @@
+{
+  "columns": {
+    "refs": "Branch / tag",
+    "graph": "Grafiek",
+    "sha": "SHA",
+    "when": "Wanneer"
+  },
+  "showColumns": "Kolommen tonen",
+  "columnMenu": {
+    "sha": "SHA",
+    "when": "Wanneer",
+    "timeIndicators": "Tijdmarkeringen",
+    "mergeIndicators": "Mergemarkeringen"
+  },
+  "empty": {
+    "title": "Nog geen commits",
+    "body": "Maak je eerste commit om de geschiedenis hier te zien verschijnen."
+  },
+  "loadingMore": "Meer commits laden…",
+  "commitRow": {
+    "hiddenRefs": "+{count} meer",
+    "mergeCommit": "Mergecommit"
+  },
+  "branchInput": {
+    "placeholder": "Voer een branchnaam in"
+  },
+  "commitMenu": {
+    "checkout": "Commit uitchecken",
+    "createBranch": "Branch hier aanmaken",
+    "mergeBranchIntoCurrent": "{branch} samenvoegen in {current}",
+    "rebaseCurrentOntoBranch": "{current} rebasen op {branch}",
+    "deleteBranch": "{branch} verwijderen",
+    "cherryPick": "Cherry-picken",
+    "revert": "Commit terugdraaien",
+    "mergeIntoCurrent": "Samenvoegen in huidige",
+    "merge": "Samenvoegen",
+    "squashMerge": "Squash-merge",
+    "rebaseFromHere": "Rebasen vanaf hier",
+    "interactiveRebase": "Interactieve rebase vanaf hier",
+    "resetToHere": "Huidige branch hierheen resetten",
+    "resetSoft": "Soft",
+    "resetMixed": "Mixed",
+    "resetHard": "Hard",
+    "copySha": "SHA kopiëren",
+    "openOnGithub": "Openen op GitHub",
+    "hideAuthor": "Commits van {name} verbergen",
+    "cherryPickCount": "{count} commits cherry-picken…",
+    "squashCount": "{count} commits squashen…",
+    "rebaseSelection": "Geselecteerde commits rebasen…",
+    "clearSelection": "Selectie wissen",
+    "compareSelection": "Geselecteerde commits vergelijken",
+    "copyTagName": "Tagnaam kopiëren"
+  },
+  "branchMenu": {
+    "checkout": "Checkout",
+    "checkoutLocal": "Lokale branch check-outen",
+    "createBranch": "Branch hier aanmaken",
+    "createWorktree": "Worktree van branch aanmaken",
+    "mergeIntoCurrent": "Samenvoegen in huidige",
+    "rebaseCurrentOntoThis": "Huidige rebasen op deze",
+    "interactiveRebaseOntoThis": "Interactieve rebase op deze…",
+    "interactiveRebaseCurrentOntoBranch": "Interactieve rebase van {current} op {branch}…",
+    "cherryPickTip": "Tipcommit cherry-picken",
+    "copyBranchName": "Branchnaam kopiëren",
+    "copyTipSha": "SHA van tipcommit kopiëren",
+    "copyCommitLink": "Link naar commit op GitHub kopiëren",
+    "copyBranchLink": "Link naar branch op GitHub kopiëren",
+    "copy": "Kopiëren",
+    "compareWithCurrent": "Vergelijken met huidige",
+    "setUpstream": "Upstream instellen…",
+    "rename": "Naam wijzigen…",
+    "pin": "Aan favorieten toevoegen",
+    "unpin": "Uit favorieten verwijderen",
+    "createTag": "Tag hier aanmaken…",
+    "deleteRemote": "Remote branch verwijderen",
+    "delete": "Branch verwijderen",
+    "rebaseSelectionOnto": "{count} commits op deze branch rebasen",
+    "solo": "Solo",
+    "stopSolo": "Solomodus stoppen"
+  },
+  "stashMenu": {
+    "apply": "Stash toepassen",
+    "pop": "Stash poppen",
+    "delete": "Stash verwijderen",
+    "editMessage": "Stashbericht bewerken"
+  },
+  "stashRow": {
+    "wipOn": "WIP op {branch}",
+    "wip": "WIP",
+    "unknownBase": "onbekende basis",
+    "hint": "basis {sha} · buiten weergave",
+    "hintWithSubject": "basis {sha} · {subject} · buiten weergave",
+    "title": "Stash aangemaakt boven {base}. Deze commit zit niet in het geladen venster (laad meer commits) of is herschreven door amend/rebase — pas de stash in dat geval handmatig toe op de opvolgende commit.",
+    "titleWithSubject": "Stash aangemaakt boven {base}, “{subject}”. Deze commit zit niet in het geladen venster (laad meer commits) of is herschreven door amend/rebase — pas de stash in dat geval handmatig toe op de opvolgende commit.",
+    "boxTitleNoBase": "Stash (onbekende basis)",
+    "boxTitle": "Stash boven {sha}",
+    "boxTitleOutsideView": "Stash boven {sha} — buiten de geladen weergave",
+    "boxTitleOutsideViewWithSubject": "Stash boven {sha} “{subject}” — buiten de geladen weergave"
+  },
+  "pendingRow": {
+    "messagePlaceholder": "Commitbericht",
+    "worktreeOn": "op {branch}",
+    "status": {
+      "modified": "Gewijzigd",
+      "added": "Toegevoegd",
+      "deleted": "Verwijderd",
+      "renamed": "Naam gewijzigd",
+      "copied": "Gekopieerd",
+      "conflicted": "Conflict",
+      "ignored": "Genegeerd"
+    }
+  },
+  "toast": {
+    "copiedSha": "SHA naar klembord gekopieerd",
+    "openingOnGithub": "Commit openen op GitHub",
+    "noGithubRemote": "Geen GitHub-remote geconfigureerd voor deze repository",
+    "clipboardUnavailable": "Klembord is niet beschikbaar",
+    "copyFailed": "Kon niet naar het klembord kopiëren",
+    "copied": "{target} gekopieerd",
+    "selectionNotLoaded": "Sommige geselecteerde commits zijn niet geladen.",
+    "linearRangeRequired": "Selecteer een aaneengesloten, lineair bereik op de huidige branch.",
+    "rebaseFromHead": "Het geselecteerde bereik moet de tip van de huidige branch bevatten.",
+    "rootCommitRange": "Een bereik dat bij de rootcommit begint, kan niet worden gerebased."
+  },
+  "copyTarget": {
+    "branchName": "branchnaam",
+    "commitSha": "commit-SHA",
+    "link": "link",
+    "tagName": "tagnaam"
+  },
+  "timeMarkers": {
+    "hour1": "1 uur geleden",
+    "hours2": "2 uur geleden",
+    "hours6": "6 uur geleden",
+    "day1": "een dag geleden",
+    "days2": "2 dagen geleden",
+    "week1": "een week geleden",
+    "weeks2": "2 weken geleden",
+    "month1": "een maand geleden",
+    "months2": "2 maanden geleden",
+    "months3": "3 maanden geleden",
+    "months6": "6 maanden geleden",
+    "year1": "een jaar geleden",
+    "years2": "2 jaar geleden",
+    "years5": "5 jaar geleden"
+  },
+  "conflictBanner": {
+    "merge": "{count} bestandsconflict gevonden bij poging tot samenvoegen in {target} | {count} bestandsconflicten gevonden bij poging tot samenvoegen in {target}",
+    "rebase": "{count} bestandsconflict gevonden tijdens rebasen | {count} bestandsconflicten gevonden tijdens rebasen",
+    "cherryPick": "{count} bestandsconflict gevonden bij poging tot cherry-pick op {target} | {count} bestandsconflicten gevonden bij poging tot cherry-pick op {target}",
+    "revert": "{count} bestandsconflict gevonden bij poging tot terugdraaien van wijzigingen op {target} | {count} bestandsconflicten gevonden bij poging tot terugdraaien van wijzigingen op {target}",
+    "pending": "{count} onopgelost conflict in {target} | {count} onopgeloste conflicten in {target}"
+  },
+  "viewMenu": {
+    "title": "Weergaveopties",
+    "heading": "Commitweergave",
+    "onlyMyWork": "Alleen mijn werk",
+    "hiddenAuthors": "Commits van auteurs verbergen",
+    "noAuthors": "Geen auteurs in weergave",
+    "clearHiddenAuthors": "Alle auteurs tonen",
+    "resetFilters": "Weergavefilters resetten",
+    "showHiddenBranches": "Verborgen branches tonen ({count})",
+    "stopSoloing": "Solomodus stoppen ({count})",
+    "showHiddenRefs": "{count} verborgen tags/remotes tonen"
+  },
+  "emptyFiltered": {
+    "title": "Geen commits komen overeen met de weergavefilters",
+    "body": "Je filters verbergen alle geladen commits. Reset ze om de geschiedenis weer te zien.",
+    "reset": "Filters resetten"
+  },
+  "detachedHead": {
+    "title": "Losgekoppelde HEAD",
+    "message": "Commits die hier worden gemaakt, horen bij geen enkele branch.",
+    "createBranch": "Branch hier maken"
+  },
+  "prompts": {
+    "rebaseSelectionMessage": "Op welke branch moeten de geselecteerde commits worden gerebased?"
+  },
+  "rebaseFromHere": "Huidige branch op deze commit rebasen"
+}

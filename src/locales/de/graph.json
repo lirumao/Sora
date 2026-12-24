@@ -1,0 +1,180 @@
+{
+  "columns": {
+    "refs": "Branch / Tag",
+    "graph": "Graph",
+    "sha": "SHA",
+    "when": "Wann"
+  },
+  "showColumns": "Spalten anzeigen",
+  "columnMenu": {
+    "sha": "SHA",
+    "when": "Wann",
+    "timeIndicators": "Zeitindikatoren",
+    "mergeIndicators": "Merge-Indikatoren"
+  },
+  "empty": {
+    "title": "Noch keine Commits",
+    "body": "Erstellen Sie Ihren ersten Commit, damit der Verlauf hier erscheint."
+  },
+  "loadingMore": "Weitere Commits werden geladen…",
+  "commitRow": {
+    "hiddenRefs": "+{count} weitere",
+    "mergeCommit": "Merge-Commit"
+  },
+  "branchInput": {
+    "placeholder": "Branch-Namen eingeben"
+  },
+  "commitMenu": {
+    "checkout": "Commit auschecken",
+    "createBranch": "Branch hier erstellen",
+    "mergeBranchIntoCurrent": "{branch} in {current} mergen",
+    "rebaseCurrentOntoBranch": "{current} auf {branch} rebasen",
+    "deleteBranch": "{branch} löschen",
+    "cherryPick": "Cherry-Pick",
+    "revert": "Commit rückgängig machen",
+    "mergeIntoCurrent": "In aktuellen Branch mergen",
+    "merge": "Merge",
+    "squashMerge": "Squash-Merge",
+    "rebaseFromHere": "Von hier rebasen",
+    "interactiveRebase": "Interaktiver Rebase von hier",
+    "resetToHere": "Aktuellen Branch hierher zurücksetzen",
+    "resetSoft": "Soft",
+    "resetMixed": "Mixed",
+    "resetHard": "Hard",
+    "copySha": "SHA kopieren",
+    "openOnGithub": "Auf GitHub öffnen",
+    "hideAuthor": "Commits von {name} ausblenden",
+    "cherryPickCount": "Cherry-Pick für {count} Commits…",
+    "squashCount": "Squash für {count} Commits…",
+    "rebaseSelection": "Ausgewählte Commits rebasen…",
+    "clearSelection": "Auswahl aufheben",
+    "compareSelection": "Ausgewählte Commits vergleichen",
+    "copyTagName": "Tag-Namen kopieren"
+  },
+  "branchMenu": {
+    "checkout": "Checkout",
+    "checkoutLocal": "Lokalen Branch auschecken",
+    "createBranch": "Branch hier erstellen",
+    "createWorktree": "Worktree aus Branch erstellen",
+    "mergeIntoCurrent": "In aktuellen Branch mergen",
+    "rebaseCurrentOntoThis": "Aktuellen Branch auf diesen rebasen",
+    "interactiveRebaseOntoThis": "Interaktiver Rebase auf diesen…",
+    "interactiveRebaseCurrentOntoBranch": "Interaktiver Rebase von {current} auf {branch}…",
+    "cherryPickTip": "Tip-Commit cherry-picken",
+    "copyBranchName": "Branch-Namen kopieren",
+    "copyTipSha": "SHA des Tip-Commits kopieren",
+    "copyCommitLink": "Link zum Commit auf GitHub kopieren",
+    "copyBranchLink": "Link zum Branch auf GitHub kopieren",
+    "copy": "Kopieren",
+    "compareWithCurrent": "Mit aktuellem Branch vergleichen",
+    "setUpstream": "Upstream festlegen…",
+    "rename": "Umbenennen…",
+    "pin": "Zu Favoriten hinzufügen",
+    "unpin": "Aus Favoriten entfernen",
+    "createTag": "Tag hier erstellen…",
+    "deleteRemote": "Remote-Branch löschen",
+    "delete": "Branch löschen",
+    "rebaseSelectionOnto": "{count} Commits auf diesen Branch rebasen",
+    "solo": "Solo",
+    "stopSolo": "Solo-Modus beenden"
+  },
+  "stashMenu": {
+    "apply": "Stash anwenden",
+    "pop": "Stash poppen",
+    "delete": "Stash löschen",
+    "editMessage": "Stash-Nachricht bearbeiten"
+  },
+  "stashRow": {
+    "wipOn": "WIP auf {branch}",
+    "wip": "WIP",
+    "unknownBase": "unbekannte Basis",
+    "hint": "Basis {sha} · außerhalb der Ansicht",
+    "hintWithSubject": "Basis {sha} · {subject} · außerhalb der Ansicht",
+    "title": "Stash wurde über {base} erstellt. Dieser Commit liegt nicht im geladenen Fenster (weitere Commits laden) oder wurde durch Amend/Rebase umgeschrieben — in diesem Fall wenden Sie den Stash manuell auf den Nachfolge-Commit an.",
+    "titleWithSubject": "Stash wurde über {base}, „{subject}“, erstellt. Dieser Commit liegt nicht im geladenen Fenster (weitere Commits laden) oder wurde durch Amend/Rebase umgeschrieben — in diesem Fall wenden Sie den Stash manuell auf den Nachfolge-Commit an.",
+    "boxTitleNoBase": "Stash (unbekannte Basis)",
+    "boxTitle": "Stash über {sha}",
+    "boxTitleOutsideView": "Stash über {sha} — außerhalb der geladenen Ansicht",
+    "boxTitleOutsideViewWithSubject": "Stash über {sha} „{subject}“ — außerhalb der geladenen Ansicht"
+  },
+  "pendingRow": {
+    "messagePlaceholder": "Commit-Nachricht",
+    "worktreeOn": "auf {branch}",
+    "status": {
+      "modified": "Geändert",
+      "added": "Hinzugefügt",
+      "deleted": "Gelöscht",
+      "renamed": "Umbenannt",
+      "copied": "Kopiert",
+      "conflicted": "Im Konflikt",
+      "ignored": "Ignoriert"
+    }
+  },
+  "toast": {
+    "copiedSha": "SHA in die Zwischenablage kopiert",
+    "openingOnGithub": "Commit wird auf GitHub geöffnet",
+    "noGithubRemote": "Für dieses Repository ist kein GitHub-Remote konfiguriert",
+    "clipboardUnavailable": "Zwischenablage ist nicht verfügbar",
+    "copyFailed": "Kopieren in die Zwischenablage fehlgeschlagen",
+    "copied": "{target} kopiert",
+    "selectionNotLoaded": "Einige ausgewählte Commits sind nicht geladen.",
+    "linearRangeRequired": "Wählen Sie einen zusammenhängenden, linearen Bereich auf dem aktuellen Branch aus.",
+    "rebaseFromHead": "Der ausgewählte Bereich muss die Spitze des aktuellen Branches enthalten.",
+    "rootCommitRange": "Ein Bereich, der am Root-Commit beginnt, kann nicht rebased werden."
+  },
+  "copyTarget": {
+    "branchName": "Branch-Name",
+    "commitSha": "Commit-SHA",
+    "link": "Link",
+    "tagName": "Tag-Name"
+  },
+  "timeMarkers": {
+    "hour1": "vor 1 Stunde",
+    "hours2": "vor 2 Stunden",
+    "hours6": "vor 6 Stunden",
+    "day1": "vor einem Tag",
+    "days2": "vor 2 Tagen",
+    "week1": "vor einer Woche",
+    "weeks2": "vor 2 Wochen",
+    "month1": "vor einem Monat",
+    "months2": "vor 2 Monaten",
+    "months3": "vor 3 Monaten",
+    "months6": "vor 6 Monaten",
+    "year1": "vor einem Jahr",
+    "years2": "vor 2 Jahren",
+    "years5": "vor 5 Jahren"
+  },
+  "conflictBanner": {
+    "merge": "{count} Dateikonflikt beim Versuch, in {target} zu mergen | {count} Dateikonflikte beim Versuch, in {target} zu mergen",
+    "rebase": "{count} Dateikonflikt beim Rebase | {count} Dateikonflikte beim Rebase",
+    "cherryPick": "{count} Dateikonflikt beim Versuch, einen Cherry-Pick auf {target} anzuwenden | {count} Dateikonflikte beim Versuch, einen Cherry-Pick auf {target} anzuwenden",
+    "revert": "{count} Dateikonflikt beim Versuch, Änderungen auf {target} rückgängig zu machen | {count} Dateikonflikte beim Versuch, Änderungen auf {target} rückgängig zu machen",
+    "pending": "{count} ungelöster Konflikt in {target} | {count} ungelöste Konflikte in {target}"
+  },
+  "viewMenu": {
+    "title": "Ansichtsoptionen",
+    "heading": "Commit-Ansicht",
+    "onlyMyWork": "Nur meine Arbeit",
+    "hiddenAuthors": "Commits von Autoren ausblenden",
+    "noAuthors": "Keine Autoren in der Ansicht",
+    "clearHiddenAuthors": "Alle Autoren anzeigen",
+    "resetFilters": "Ansichtsfilter zurücksetzen",
+    "showHiddenBranches": "Ausgeblendete Branches anzeigen ({count})",
+    "stopSoloing": "Solo-Modus beenden ({count})",
+    "showHiddenRefs": "{count} ausgeblendete Tags/Remotes anzeigen"
+  },
+  "emptyFiltered": {
+    "title": "Keine Commits entsprechen den Ansichtsfiltern",
+    "body": "Ihre Filter blenden alle geladenen Commits aus. Setzen Sie sie zurück, um den Verlauf wiederzusehen.",
+    "reset": "Ansichtsfilter zurücksetzen"
+  },
+  "detachedHead": {
+    "title": "Losgelöster HEAD",
+    "message": "Hier erstellte Commits gehören zu keinem Branch.",
+    "createBranch": "Branch hier erstellen"
+  },
+  "prompts": {
+    "rebaseSelectionMessage": "Auf welchen Branch sollen die ausgewählten Commits rebased werden?"
+  },
+  "rebaseFromHere": "Aktuellen Branch auf diesen Commit rebasen"
+}
